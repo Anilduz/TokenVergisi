@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TokenVergisi.Cli/TokenVergisi.Cli.csproj" />
+    <Project Path="src/TokenVergisi.Core/TokenVergisi.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TokenVergisi.Tests/TokenVergisi.Tests.csproj" />
+  </Folder>
+</Solution>

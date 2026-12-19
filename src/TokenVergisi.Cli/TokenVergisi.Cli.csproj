@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>tokenvergisi</AssemblyName>
+    <RootNamespace>TokenVergisi.Cli</RootNamespace>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>tokenvergisi</ToolCommandName>
+    <PackageId>TokenVergisi</PackageId>
+    <Description>CLI that counts tokens for Turkish text across LLM tokenizers, compares Turkish and English, runs a parallel-corpus benchmark and suggests prompt savings.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\TokenVergisi.Core\TokenVergisi.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="..\..\data\**\*" LinkBase="data" CopyToOutputDirectory="PreserveNewest" Pack="false" />
+  </ItemGroup>
+</Project>
