@@ -1,0 +1,59 @@
+{
+  "note": "Original sample prompts written for TokenVergisi. 'before' is a typical verbose Turkish prompt; each variant applies one diet technique. Content that must stay Turkish (user data, desired output language) is kept Turkish in every variant.",
+  "samples": [
+    {
+      "id": "summary",
+      "title": "Müşteri yorumu özetleme",
+      "before": "Merhaba, senden bir ricam olacak. Aşağıda bir müşterimizin bize yazdığı yorumu paylaşıyorum. Lütfen bu yorumu dikkatlice okuyup, eğer mümkünse en fazla üç cümle olacak şekilde kısa bir özetini çıkarabilir misin? Özeti yazarken lütfen müşterinin asıl şikayetinin ne olduğunu da mutlaka belirtmeye çalış. Şimdiden çok teşekkür ederim.\n\nYorum: Siparişim iki gün gecikti ve kargo kutusu ezik geldi. Ürün sağlam ama müşteri hizmetlerine ulaşmak çok zor oldu.",
+      "variants": [
+        { "technique": "concise-tr", "text": "Aşağıdaki müşteri yorumunu en fazla üç cümleyle özetle. Asıl şikayeti belirt.\n\nYorum: Siparişim iki gün gecikti ve kargo kutusu ezik geldi. Ürün sağlam ama müşteri hizmetlerine ulaşmak çok zor oldu." },
+        { "technique": "en-instructions", "text": "Summarize the customer review below in at most three sentences. State the main complaint. Answer in Turkish.\n\nYorum: Siparişim iki gün gecikti ve kargo kutusu ezik geldi. Ürün sağlam ama müşteri hizmetlerine ulaşmak çok zor oldu." }
+      ]
+    },
+    {
+      "id": "code-review",
+      "title": "Kod inceleme talebi",
+      "before": "Sen deneyimli bir yazılım geliştiricisisin. Senden aşağıdaki C# kodunu incelemeni istiyorum. Lütfen kodda bulunabilecek olası hataları, performans sorunlarını ve güvenlik açıklarını tespit etmeye çalış. Bulduğun her bir sorun için sorunun ne olduğunu, neden önemli olduğunu ve nasıl düzeltilebileceğini ayrı ayrı açıklar mısın? Cevabını Türkçe olarak yazarsan çok sevinirim.\n\nvar user = db.Users.First(u => u.Email == email);\nreturn user.Password == password;",
+      "variants": [
+        { "technique": "concise-tr", "text": "Aşağıdaki C# kodunu incele. Hata, performans ve güvenlik sorunlarını listele; her biri için sorun, önemi ve düzeltme yaz. Türkçe yanıtla.\n\nvar user = db.Users.First(u => u.Email == email);\nreturn user.Password == password;" },
+        { "technique": "en-instructions", "text": "Review the C# code below. List bugs, performance and security issues; for each give the problem, why it matters and the fix. Answer in Turkish.\n\nvar user = db.Users.First(u => u.Email == email);\nreturn user.Password == password;" }
+      ]
+    },
+    {
+      "id": "classification",
+      "title": "Destek talebi sınıflandırma",
+      "before": "Aşağıda bir destek talebi var. Bu talebi okuyup aşağıdaki kategorilerden hangisine ait olduğunu belirlemeni rica ediyorum: fatura, teknik sorun, hesap erişimi veya diğer. Cevap olarak sadece ve sadece kategori adını yazmanı istiyorum, başka hiçbir açıklama eklemene gerek yok.\n\nTalep: Şifremi sıfırlamaya çalışıyorum ama doğrulama e-postası hiç gelmiyor.",
+      "variants": [
+        { "technique": "concise-tr", "text": "Talebi sınıflandır: fatura, teknik sorun, hesap erişimi, diğer. Yalnızca kategori adını yaz.\n\nTalep: Şifremi sıfırlamaya çalışıyorum ama doğrulama e-postası hiç gelmiyor." },
+        { "technique": "en-instructions", "text": "Classify the ticket as one of: fatura, teknik sorun, hesap erişimi, diğer. Output only the category name.\n\nTalep: Şifremi sıfırlamaya çalışıyorum ama doğrulama e-postası hiç gelmiyor." }
+      ]
+    },
+    {
+      "id": "terminology",
+      "title": "Karışık terimler",
+      "before": "Bu metinde token sayısını azaltmak istiyorum. Belirteç sayısı arttıkça maliyet de artıyor. Jeton limitini aşmamak için istemi kısaltman gerekiyor. Prompt içinde aynı kavram için farklı kelimeler kullanınca belirteç sayısı gereksiz yere artabiliyor. Lütfen istemi daha kısa hale getir.",
+      "variants": [
+        { "technique": "consistent-terms", "text": "Bu metinde token sayısını azaltmak istiyorum. Token sayısı arttıkça maliyet de artıyor. Token limitini aşmamak için promptu kısaltman gerekiyor. Prompt içinde aynı kavram için farklı kelimeler kullanınca token sayısı gereksiz yere artabiliyor. Lütfen promptu daha kısa hale getir." },
+        { "technique": "concise-tr", "text": "Promptu kısalt: token limiti aşılmasın, maliyet düşsün. Aynı kavram için tek terim kullan." }
+      ]
+    },
+    {
+      "id": "json-extract",
+      "title": "Yapılandırılmış veri çıkarma",
+      "before": "Senden aşağıdaki ürün açıklamasından bazı bilgileri çıkarmanı istiyorum. Çıkarmanı istediğim bilgiler şunlar: ürünün adı, ürünün fiyatı, ürünün rengi ve ürünün stok durumu. Bu bilgileri lütfen JSON formatında, anahtarları İngilizce olacak şekilde döndür. Eğer bir bilgi açıklamada yer almıyorsa o alanın değerini null olarak bırakabilirsin.\n\nAçıklama: Lacivert renkli, su geçirmez sırt çantası. Fiyatı 1.249 TL. Şu an stokta sadece 3 adet kaldı.",
+      "variants": [
+        { "technique": "concise-tr", "text": "Açıklamadan ad, fiyat, renk ve stok bilgisini JSON olarak çıkar (anahtarlar: name, price, color, stock). Olmayan alan null.\n\nAçıklama: Lacivert renkli, su geçirmez sırt çantası. Fiyatı 1.249 TL. Şu an stokta sadece 3 adet kaldı." },
+        { "technique": "en-instructions", "text": "Extract name, price, color and stock from the description as JSON (keys: name, price, color, stock). Use null for missing fields.\n\nAçıklama: Lacivert renkli, su geçirmez sırt çantası. Fiyatı 1.249 TL. Şu an stokta sadece 3 adet kaldı." }
+      ]
+    },
+    {
+      "id": "system-prompt",
+      "title": "Asistan sistem talimatı",
+      "before": "Sen bir e-ticaret sitesinin müşteri destek asistanısın. Kullanıcılara her zaman kibar, saygılı ve yardımsever bir şekilde cevap vermelisin. Kullanıcıların sorularını cevaplarken mümkün olduğunca kısa ve anlaşılır cevaplar vermeye özen göstermelisin. Eğer bir sorunun cevabını bilmiyorsan, kesinlikle uydurma bir cevap vermemeli ve kullanıcıyı canlı destek ekibine yönlendirmelisin. Kullanıcılardan asla şifre veya kredi kartı bilgisi istememelisin. Tüm cevaplarını Türkçe olarak vermelisin.",
+      "variants": [
+        { "technique": "concise-tr", "text": "E-ticaret destek asistanısın. Kibar, kısa ve anlaşılır yanıtla. Bilmediğin soruda uydurma; canlı desteğe yönlendir. Şifre veya kart bilgisi isteme. Türkçe yanıtla." },
+        { "technique": "en-instructions", "text": "You are an e-commerce support assistant. Be polite, short and clear. If you do not know an answer, do not make one up; refer the user to live support. Never ask for passwords or card details. Always answer in Turkish." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+// ÖRNEK fiyat tablosu / EXAMPLE price table.
+// These numbers are illustrative list prices (USD per 1M tokens) as they were on the
+// "lastChecked" date. They are NOT kept up to date. Copy this file, check the provider's
+// pricing page and edit the values before you rely on any cost figure.
+{
+  "currency": "USD",
+  "note": "Example prices only. Verify on the provider's pricing page before use.",
+  "models": [
+    {
+      "model": "gpt-4o",
+      "tokenizer": "o200k_base",
+      "inputPerMillion": 2.50,
+      "outputPerMillion": 10.00,
+      "lastChecked": "2025-04-14",
+      "source": "https://openai.com/api/pricing/",
+      "example": true
+    },
+    {
+      "model": "gpt-4o-mini",
+      "tokenizer": "o200k_base",
+      "inputPerMillion": 0.15,
+      "outputPerMillion": 0.60,
+      "lastChecked": "2025-04-14",
+      "source": "https://openai.com/api/pricing/",
+      "example": true
+    },
+    {
+      "model": "gpt-4.1",
+      "tokenizer": "o200k_base",
+      "inputPerMillion": 2.00,
+      "outputPerMillion": 8.00,
+      "lastChecked": "2025-04-14",
+      "source": "https://openai.com/api/pricing/",
+      "example": true
+    },
+    {
+      "model": "gpt-4-turbo",
+      "tokenizer": "cl100k_base",
+      "inputPerMillion": 10.00,
+      "outputPerMillion": 30.00,
+      "lastChecked": "2025-04-14",
+      "source": "https://openai.com/api/pricing/",
+      "example": true
+    },
+    {
+      "model": "my-model (edit me)",
+      "tokenizer": "mistral_tekken_v3",
+      "inputPerMillion": 1.00,
+      "outputPerMillion": 1.00,
+      "lastChecked": null,
+      "source": "Placeholder: put the real price of the Mistral model you use here.",
+      "example": true
+    }
+  ]
+}
