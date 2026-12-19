@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TokenVergisi — Türkçe metnin LLM token vergisi</title>
+<meta name="description" content="Türkçe metin, aynı içeriğin İngilizcesine göre LLM tokenizer'larında kaç kat daha fazla token tutuyor? 100 paralel cümle ile ölçülmüş sonuçlar.">
+<style>
+  :root { --bg:#fbfaf8; --fg:#1b1b1b; --muted:#666; --line:#e5e2dc; --accent:#c8102e; --card:#fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141414; --fg:#eee; --muted:#9a9a9a; --line:#2c2c2c; --accent:#ff4d5e; --card:#1c1c1c; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  main { max-width:980px; margin:0 auto; padding:40px 20px 80px; }
+  h1 { font-size:clamp(28px,5vw,44px); line-height:1.1; margin:0 0 8px; letter-spacing:-0.02em; }
+  h1 span { color:var(--accent); }
+  h2 { margin-top:48px; font-size:22px; }
+  p.lead { color:var(--muted); max-width:70ch; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin:28px 0; }
+  .tile { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  .tile b { display:block; font-size:30px; color:var(--accent); font-variant-numeric:tabular-nums; }
+  .tile small { color:var(--muted); }
+  table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; font-size:14px; }
+  th, td { padding:7px 8px; border-bottom:1px solid var(--line); text-align:right; }
+  th:first-child, td:first-child { text-align:left; }
+  th { font-weight:600; color:var(--muted); }
+  code { font-size:13px; }
+  .bar { display:flex; align-items:center; gap:10px; margin:6px 0; }
+  .bar .name { width:170px; font-size:14px; text-align:right; }
+  .bar .track { flex:1; position:relative; height:24px; }
+  .bar .fill { height:100%; background:var(--accent); border-radius:3px; }
+  .bar .one { position:absolute; top:-4px; bottom:-4px; border-left:1px dashed var(--muted); }
+  .bar .val { width:56px; font-weight:600; }
+  textarea { width:100%; min-height:120px; font:inherit; padding:10px; border-radius:8px; border:1px solid var(--line); background:var(--card); color:var(--fg); }
+  .note { font-size:13px; color:var(--muted); }
+  .pairs td { text-align:left; vertical-align:top; }
+  input[type=search] { width:100%; padding:8px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--fg); font:inherit; }
+  footer { margin-top:60px; color:var(--muted); font-size:13px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Token<span>Vergisi</span></h1>
+  <p class="lead">Aynı içerik Türkçe yazıldığında LLM tokenizer'larında kaç token daha tutuyor? Bu sayfa, depodaki 100 paralel cümlelik örnek külliyatla <code>tokenvergisi bench</code> komutunun ürettiği raporu gösterir. Sayılar ölçümdür; fiyatlar örnektir.</p>
+
+  <div class="tiles" id="tiles"></div>
+
+  <h2>Türkçe / İngilizce token oranı</h2>
+  <div id="bars" role="img" aria-label="Tokenizer başına Türkçe/İngilizce token oranı"></div>
+  <p class="note">1.00 = vergi yok. Kesikli çizgi 1.00'ı gösterir.</p>
+  <div id="table"></div>
+
+  <h2>Kendi metnin için kaba tahmin</h2>
+  <p class="note">Tarayıcıda gerçek tokenizer çalışmıyor. Bu kutu, külliyattan ölçülen <em>Türkçe token/kelime</em> ortalamasıyla tahmin yapar. Gerçek sayım için: <code>tokenvergisi count "metin"</code>.</p>
+  <textarea id="input" placeholder="Türkçe metni buraya yapıştır…">Kod incelemesinde değişken isimlerinin daha açıklayıcı olması istendi.</textarea>
+  <div id="estimate"></div>
+
+  <h2>Cümle cümle</h2>
+  <input type="search" id="filter" placeholder="Ara (ör. veritabanı, model, kahve)…" aria-label="Cümle ara">
+  <div id="pairs"></div>
+
+  <footer>
+    Kaynak kod, yöntem ve sınırlamalar: <a href="https://github.com/Anilduz/tokenvergisi">github.com/Anilduz/tokenvergisi</a> · MIT
+    · <span id="gen"></span>
+  </footer>
+</main>
+<script>
+const fmt = (v, d = 2) => Number(v).toFixed(d);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const wordCount = s => (s.match(/[\p{L}\p{N}\p{M}]+(?:['’][\p{L}\p{M}]+)*/gu) || []).length;
+
+async function load() {
+  const [report, corpus] = await Promise.all([
+    fetch("report.json").then(r => r.json()),
+    fetch("tr-en.tsv").then(r => r.text()).catch(() => ""),
+  ]);
+  const toks = report.tokenizers;
+  const ratio = t => t.turkishTokens / t.englishTokens;
+  const best = toks.reduce((a, b) => ratio(a) < ratio(b) ? a : b);
+  const worst = toks.reduce((a, b) => ratio(a) > ratio(b) ? a : b);
+  document.getElementById("gen").textContent = `Rapor: ${report.generatedAt.slice(0, 10)}, TokenVergisi ${report.toolVersion}`;
+
+  document.getElementById("tiles").innerHTML = [
+    [report.corpus.pairs, "paralel cümle çifti"],
+    [fmt(ratio(best)) + "×", `en düşük oran (${best.id})`],
+    [fmt(ratio(worst)) + "×", `en yüksek oran (${worst.id})`],
+    [fmt(best.turkishTokensPerWord), `Türkçe token/kelime (${best.id})`],
+  ].map(([v, l]) => `<div class="tile"><b>${esc(v)}</b><small>${esc(l)}</small></div>`).join("");
+
+  const max = Math.max(2, Math.ceil(Math.max(...toks.map(ratio)) * 2) / 2);
+  document.getElementById("bars").innerHTML = [...toks].sort((a, b) => ratio(b) - ratio(a)).map(t =>
+    `<div class="bar"><span class="name"><code>${esc(t.id)}</code></span>
+      <span class="track"><span class="one" style="left:${100 / max}%"></span><div class="fill" style="width:${ratio(t) / max * 100}%"></div></span>
+      <span class="val">${fmt(ratio(t))}×</span></div>`).join("");
+
+  document.getElementById("table").innerHTML = `<table><thead><tr><th>Tokenizer</th><th>Neye karşılık gelir</th><th>TR token</th><th>EN token</th><th>Vergi</th><th>TR token/kelime</th><th>ASCII'ye çevirince</th></tr></thead><tbody>` +
+    toks.map(t => {
+      const b = t.breakdown, change = (b.foldedTokens - b.originalTokens) / b.originalTokens * 100;
+      return `<tr><td><code>${esc(t.id)}</code></td><td style="text-align:left;font-size:12px">${esc(t.approximates)}</td><td>${t.turkishTokens}</td><td>${t.englishTokens}</td><td>+${fmt((ratio(t) - 1) * 100, 0)}%</td><td>${fmt(t.turkishTokensPerWord)}</td><td>${change > 0 ? "+" : ""}${fmt(change, 1)}%</td></tr>`;
+    }).join("") + `</tbody></table>`;
+
+  const input = document.getElementById("input");
+  const update = () => {
+    const w = wordCount(input.value);
+    document.getElementById("estimate").innerHTML = `<p>${w} kelime → ` + toks.map(t => `<code>${esc(t.id)}</code> ≈ ${Math.round(w * t.turkishTokensPerWord)}`).join(", ") + ` token <span class="note">(tahmin)</span></p>`;
+  };
+  input.addEventListener("input", update);
+  update();
+
+  const text = {};
+  corpus.split("\n").slice(1).forEach(line => { const c = line.split("\t"); if (c.length === 4) text[c[0]] = { tr: c[2], en: c[3] }; });
+  const id0 = best.id;
+  const render = q => {
+    const rows = report.pairs.filter(p => !q || (text[p.id] && (text[p.id].tr + " " + text[p.id].en).toLocaleLowerCase("tr").includes(q.toLocaleLowerCase("tr"))));
+    document.getElementById("pairs").innerHTML = `<table class="pairs"><thead><tr><th>Türkçe</th><th>English</th><th>${esc(id0)} TR/EN</th></tr></thead><tbody>` +
+      rows.map(p => `<tr><td>${esc(text[p.id]?.tr ?? p.id)}</td><td>${esc(text[p.id]?.en ?? "")}</td><td>${p.turkish[id0]}/${p.english[id0]}</td></tr>`).join("") + `</tbody></table>`;
+  };
+  document.getElementById("filter").addEventListener("input", e => render(e.target.value));
+  render("");
+}
+load().catch(e => { document.getElementById("tiles").textContent = "Rapor yüklenemedi: " + e.message; });
+</script>
+</body>
+</html>

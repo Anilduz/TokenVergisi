@@ -1,0 +1,4933 @@
+{
+  "generatedAt": "2026-12-19T19:09:37.1746043+00:00",
+  "toolVersion": "0.1.0",
+  "corpus": {
+    "name": "tr-en",
+    "pairs": 100,
+    "turkishWords": 850,
+    "englishWords": 1222,
+    "turkishCharacters": 6710,
+    "englishCharacters": 6993
+  },
+  "corpusIssues": [],
+  "tokenizers": [
+    {
+      "id": "o200k_base",
+      "displayName": "OpenAI o200k_base",
+      "approximates": "GPT-4o, GPT-4o mini, GPT-4.1, o1/o3/o4-mini family (exact for these, per tiktoken's model map)",
+      "turkishTokens": 1932,
+      "englishTokens": 1367,
+      "medianPairRatio": 1.4,
+      "p90PairRatio": 1.909848484848485,
+      "turkishTokensPerWord": 2.2729411764705882,
+      "englishTokensPerWord": 1.118657937806874,
+      "turkishCharactersPerToken": 3.4730848861283645,
+      "englishCharactersPerToken": 5.115581565471836,
+      "categories": [
+        {
+          "category": "ai",
+          "turkishTokens": 633,
+          "englishTokens": 427,
+          "ratio": 1.4824355971896956
+        },
+        {
+          "category": "everyday",
+          "turkishTokens": 509,
+          "englishTokens": 419,
+          "ratio": 1.2147971360381862
+        },
+        {
+          "category": "software",
+          "turkishTokens": 790,
+          "englishTokens": 521,
+          "ratio": 1.5163147792706333
+        }
+      ],
+      "breakdown": {
+        "tokenizerId": "o200k_base",
+        "originalTokens": 1932,
+        "foldedTokens": 2037,
+        "tokensPerWordWithSpecialLetters": 2.4592074592074593,
+        "tokensPerWordWithoutSpecialLetters": 1.7767220902612826,
+        "wordsWithSpecialLetters": 429,
+        "wordsWithoutSpecialLetters": 421,
+        "letters": [
+          {
+            "letter": "ç",
+            "words": 91,
+            "tokensOriginal": 178,
+            "tokensFolded": 229,
+            "extraTokensPerWord": -0.5604395604395604
+          },
+          {
+            "letter": "ğ",
+            "words": 64,
+            "tokensOriginal": 190,
+            "tokensFolded": 202,
+            "extraTokensPerWord": -0.1875
+          },
+          {
+            "letter": "ı",
+            "words": 196,
+            "tokensOriginal": 512,
+            "tokensFolded": 559,
+            "extraTokensPerWord": -0.23979591836734693
+          },
+          {
+            "letter": "ö",
+            "words": 42,
+            "tokensOriginal": 93,
+            "tokensFolded": 97,
+            "extraTokensPerWord": -0.09523809523809523
+          },
+          {
+            "letter": "ş",
+            "words": 80,
+            "tokensOriginal": 221,
+            "tokensFolded": 241,
+            "extraTokensPerWord": -0.25
+          },
+          {
+            "letter": "ü",
+            "words": 84,
+            "tokensOriginal": 202,
+            "tokensFolded": 221,
+            "extraTokensPerWord": -0.2261904761904762
+          },
+          {
+            "letter": "İ",
+            "words": 3,
+            "tokensOriginal": 8,
+            "tokensFolded": 8,
+            "extraTokensPerWord": 0
+          }
+        ],
+        "ladders": [
+          {
+            "gloss": "house → from our houses",
+            "steps": [
+              {
+                "form": "ev",
+                "tokens": 1,
+                "pieces": [
+                  " ev"
+                ]
+              },
+              {
+                "form": "evler",
+                "tokens": 2,
+                "pieces": [
+                  " ev",
+                  "ler"
+                ]
+              },
+              {
+                "form": "evlerimiz",
+                "tokens": 3,
+                "pieces": [
+                  " ev",
+                  "ler",
+                  "imiz"
+                ]
+              },
+              {
+                "form": "evlerimizden",
+                "tokens": 4,
+                "pieces": [
+                  " ev",
+                  "ler",
+                  "imiz",
+                  "den"
+                ]
+              },
+              {
+                "form": "evlerimizdekiler",
+                "tokens": 5,
+                "pieces": [
+                  " ev",
+                  "ler",
+                  "imiz",
+                  "dek",
+                  "iler"
+                ]
+              }
+            ],
+            "tokensPerStep": 1
+          },
+          {
+            "gloss": "software → from our developers",
+            "steps": [
+              {
+                "form": "yazılım",
+                "tokens": 2,
+                "pieces": [
+                  " yaz",
+                  "ılım"
+                ]
+              },
+              {
+                "form": "yazılımcı",
+                "tokens": 4,
+                "pieces": [
+                  " yaz",
+                  "ılı",
+                  "mc",
+                  "ı"
+                ]
+              },
+              {
+                "form": "yazılımcılar",
+                "tokens": 4,
+                "pieces": [
+                  " yaz",
+                  "ılı",
+                  "mc",
+                  "ılar"
+                ]
+              },
+              {
+                "form": "yazılımcılarımız",
+                "tokens": 5,
+                "pieces": [
+                  " yaz",
+                  "ılı",
+                  "mc",
+                  "ılar",
+                  "ımız"
+                ]
+              },
+              {
+                "form": "yazılımcılarımızdan",
+                "tokens": 6,
+                "pieces": [
+                  " yaz",
+                  "ılı",
+                  "mc",
+                  "ılar",
+                  "ımız",
+                  "dan"
+                ]
+              }
+            ],
+            "tokensPerStep": 1
+          },
+          {
+            "gloss": "model → from our models",
+            "steps": [
+              {
+                "form": "model",
+                "tokens": 1,
+                "pieces": [
+                  " model"
+                ]
+              },
+              {
+                "form": "modeller",
+                "tokens": 1,
+                "pieces": [
+                  " modeller"
+                ]
+              },
+              {
+                "form": "modellerimiz",
+                "tokens": 2,
+                "pieces": [
+                  " modeller",
+                  "imiz"
+                ]
+              },
+              {
+                "form": "modellerimizden",
+                "tokens": 3,
+                "pieces": [
+                  " modeller",
+                  "imiz",
+                  "den"
+                ]
+              },
+              {
+                "form": "modellerimizdeki",
+                "tokens": 4,
+                "pieces": [
+                  " modeller",
+                  "imiz",
+                  "de",
+                  "ki"
+                ]
+              }
+            ],
+            "tokensPerStep": 0.75
+          },
+          {
+            "gloss": "run → runnability",
+            "steps": [
+              {
+                "form": "çalıştır",
+                "tokens": 2,
+                "pieces": [
+                  " çalış",
+                  "tır"
+                ]
+              },
+              {
+                "form": "çalıştırıl",
+                "tokens": 3,
+                "pieces": [
+                  " çalış",
+                  "tır",
+                  "ıl"
+                ]
+              },
+              {
+                "form": "çalıştırılabil",
+                "tokens": 4,
+                "pieces": [
+                  " çalış",
+                  "tır",
+                  "ıl",
+                  "abil"
+                ]
+              },
+              {
+                "form": "çalıştırılabilir",
+                "tokens": 4,
+                "pieces": [
+                  " çalış",
+                  "tır",
+                  "ıl",
+                  "abilir"
+                ]
+              },
+              {
+                "form": "çalıştırılabilirlik",
+                "tokens": 5,
+                "pieces": [
+                  " çalış",
+                  "tır",
+                  "ıl",
+                  "abilir",
+                  "lik"
+                ]
+              }
+            ],
+            "tokensPerStep": 0.75
+          },
+          {
+            "gloss": "change → the ones we could not change",
+            "steps": [
+              {
+                "form": "değiştir",
+                "tokens": 2,
+                "pieces": [
+                  " değiş",
+                  "tir"
+                ]
+              },
+              {
+                "form": "değiştirdik",
+                "tokens": 3,
+                "pieces": [
+                  " değişt",
+                  "ird",
+                  "ik"
+                ]
+              },
+              {
+                "form": "değiştiremedik",
+                "tokens": 4,
+                "pieces": [
+                  " değişt",
+                  "ire",
+                  "med",
+                  "ik"
+                ]
+              },
+              {
+                "form": "değiştiremediklerimiz",
+                "tokens": 5,
+                "pieces": [
+                  " değişt",
+                  "ire",
+                  "med",
+                  "ikler",
+                  "imiz"
+                ]
+              },
+              {
+                "form": "değiştiremediklerimizden",
+                "tokens": 6,
+                "pieces": [
+                  " değişt",
+                  "ire",
+                  "med",
+                  "ikler",
+                  "imiz",
+                  "den"
+                ]
+              }
+            ],
+            "tokensPerStep": 1
+          },
+          {
+            "gloss": "test → was it not tested?",
+            "steps": [
+              {
+                "form": "test",
+                "tokens": 1,
+                "pieces": [
+                  " test"
+                ]
+              },
+              {
+                "form": "testler",
+                "tokens": 2,
+                "pieces": [
+                  " test",
+                  "ler"
+                ]
+              },
+              {
+                "form": "test edil",
+                "tokens": 2,
+                "pieces": [
+                  " test",
+                  " edil"
+                ]
+              },
+              {
+                "form": "test edilmedi",
+                "tokens": 3,
+                "pieces": [
+                  " test",
+                  " edil",
+                  "medi"
+                ]
+              },
+              {
+                "form": "test edilmedi mi",
+                "tokens": 4,
+                "pieces": [
+                  " test",
+                  " edil",
+                  "medi",
+                  " mi"
+                ]
+              }
+            ],
+            "tokensPerStep": 0.75
+          }
+        ],
+        "foldSavingPercent": -5.434782608695652
+      },
+      "ratio": 1.4133138258961229,
+      "taxPercent": 41.33138258961229
+    },
+    {
+      "id": "cl100k_base",
+      "displayName": "OpenAI cl100k_base",
+      "approximates": "GPT-4, GPT-3.5-turbo, text-embedding-3-* (exact)",
+      "turkishTokens": 2639,
+      "englishTokens": 1371,
+      "medianPairRatio": 1.8944444444444444,
+      "p90PairRatio": 2.645238095238095,
+      "turkishTokensPerWord": 3.104705882352941,
+      "englishTokensPerWord": 1.1219312602291325,
+      "turkishCharactersPerToken": 2.5426297840090943,
+      "englishCharactersPerToken": 5.100656455142232,
+      "categories": [
+        {
+          "category": "ai",
+          "turkishTokens": 890,
+          "englishTokens": 429,
+          "ratio": 2.0745920745920747
+        },
+        {
+          "category": "everyday",
+          "turkishTokens": 679,
+          "englishTokens": 421,
+          "ratio": 1.6128266033254157
+        },
+        {
+          "category": "software",
+          "turkishTokens": 1070,
+          "englishTokens": 521,
+          "ratio": 2.053742802303263
+        }
+      ],
+      "breakdown": {
+        "tokenizerId": "cl100k_base",
+        "originalTokens": 2639,
+        "foldedTokens": 2438,
+        "tokensPerWordWithSpecialLetters": 3.6083916083916083,
+        "tokensPerWordWithoutSpecialLetters": 2.2779097387173395,
+        "wordsWithSpecialLetters": 429,
+        "wordsWithoutSpecialLetters": 421,
+        "letters": [
+          {
+            "letter": "ç",
+            "words": 91,
+            "tokensOriginal": 282,
+            "tokensFolded": 262,
+            "extraTokensPerWord": 0.21978021978021978
+          },
+          {
+            "letter": "ğ",
+            "words": 64,
+            "tokensOriginal": 274,
+            "tokensFolded": 231,
+            "extraTokensPerWord": 0.671875
+          },
+          {
+            "letter": "ı",
+            "words": 196,
+            "tokensOriginal": 765,
+            "tokensFolded": 668,
+            "extraTokensPerWord": 0.49489795918367346
+          },
+          {
+            "letter": "ö",
+            "words": 42,
+            "tokensOriginal": 141,
+            "tokensFolded": 109,
+            "extraTokensPerWord": 0.7619047619047619
+          },
+          {
+            "letter": "ş",
+            "words": 80,
+            "tokensOriginal": 338,
+            "tokensFolded": 273,
+            "extraTokensPerWord": 0.8125
+          },
+          {
+            "letter": "ü",
+            "words": 84,
+            "tokensOriginal": 316,
+            "tokensFolded": 251,
+            "extraTokensPerWord": 0.7738095238095238
+          },
+          {
+            "letter": "İ",
+            "words": 3,
+            "tokensOriginal": 10,
+            "tokensFolded": 9,
+            "extraTokensPerWord": 0.3333333333333333
+          }
+        ],
+        "ladders": [
+          {
+            "gloss": "house → from our houses",
+            "steps": [
+              {
+                "form": "ev",
+                "tokens": 1,
+                "pieces": [
+                  " ev"
+                ]
+              },
+              {
+                "form": "evler",
+                "tokens": 2,
+                "pieces": [
+                  " ev",
+                  "ler"
+                ]
+              },
+              {
+                "form": "evlerimiz",
+                "tokens": 4,
+                "pieces": [
+                  " ev",
+                  "ler",
+                  "im",
+                  "iz"
+                ]
+              },
+              {
+                "form": "evlerimizden",
+                "tokens": 5,
+                "pieces": [
+                  " ev",
+                  "ler",
+                  "im",
+                  "iz",
+                  "den"
+                ]
+              },
+              {
+                "form": "evlerimizdekiler",
+                "tokens": 6,
+                "pieces": [
+                  " ev",
+                  "ler",
+                  "im",
+                  "iz",
+                  "dek",
+                  "iler"
+                ]
+              }
+            ],
+            "tokensPerStep": 1.25
+          },
+          {
+            "gloss": "software → from our developers",
+            "steps": [
+              {
+                "form": "yazılım",
+                "tokens": 3,
+                "pieces": [
+                  " yaz",
+                  "ılı",
+                  "m"
+                ]
+              },
+              {
+                "form": "yazılımcı",
+                "tokens": 4,
+                "pieces": [
+                  " yaz",
+                  "ılı",
+                  "mc",
+                  "ı"
+                ]
+              },
+              {
+                "form": "yazılımcılar",
+                "tokens": 5,
+                "pieces": [
+                  " yaz",
+                  "ılı",
+                  "mc",
+                  "ı",
+                  "lar"
+                ]
+              },
+              {
+                "form": "yazılımcılarımız",
+                "tokens": 7,
+                "pieces": [
+                  " yaz",
+                  "ılı",
+                  "mc",
+                  "ı",
+                  "lar",
+                  "ım",
+                  "ız"
+                ]
+              },
+              {
+                "form": "yazılımcılarımızdan",
+                "tokens": 8,
+                "pieces": [
+                  " yaz",
+                  "ılı",
+                  "mc",
+                  "ı",
+                  "lar",
+                  "ım",
+                  "ız",
+                  "dan"
+                ]
+              }
+            ],
+            "tokensPerStep": 1.25
+          },
+          {
+            "gloss": "model → from our models",
+            "steps": [
+              {
+                "form": "model",
+                "tokens": 1,
+                "pieces": [
+                  " model"
+                ]
+              },
+              {
+                "form": "modeller",
+                "tokens": 2,
+                "pieces": [
+                  " mod",
+                  "eller"
+                ]
+              },
+              {
+                "form": "modellerimiz",
+                "tokens": 4,
+                "pieces": [
+                  " mod",
+                  "eller",
+                  "im",
+                  "iz"
+                ]
+              },
+              {
+                "form": "modellerimizden",
+                "tokens": 5,
+                "pieces": [
+                  " mod",
+                  "eller",
+                  "im",
+                  "iz",
+                  "den"
+                ]
+              },
+              {
+                "form": "modellerimizdeki",
+                "tokens": 6,
+                "pieces": [
+                  " mod",
+                  "eller",
+                  "im",
+                  "iz",
+                  "de",
+                  "ki"
+                ]
+              }
+            ],
+            "tokensPerStep": 1.25
+          },
+          {
+            "gloss": "run → runnability",
+            "steps": [
+              {
+                "form": "çalıştır",
+                "tokens": 3,
+                "pieces": [
+                  " çalış",
+                  "t",
+                  "ır"
+                ]
+              },
+              {
+                "form": "çalıştırıl",
+                "tokens": 4,
+                "pieces": [
+                  " çalış",
+                  "t",
+                  "ır",
+                  "ıl"
+                ]
+              },
+              {
+                "form": "çalıştırılabil",
+                "tokens": 5,
+                "pieces": [
+                  " çalış",
+                  "t",
+                  "ır",
+                  "ıl",
+                  "abil"
+                ]
+              },
+              {
+                "form": "çalıştırılabilir",
+                "tokens": 5,
+                "pieces": [
+                  " çalış",
+                  "t",
+                  "ır",
+                  "ıl",
+                  "abilir"
+                ]
+              },
+              {
+                "form": "çalıştırılabilirlik",
+                "tokens": 6,
+                "pieces": [
+                  " çalış",
+                  "t",
+                  "ır",
+                  "ıl",
+                  "abilir",
+                  "lik"
+                ]
+              }
+            ],
+            "tokensPerStep": 0.75
+          },
+          {
+            "gloss": "change → the ones we could not change",
+            "steps": [
+              {
+                "form": "değiştir",
+                "tokens": 3,
+                "pieces": [
+                  " de",
+                  "ği",
+                  "ştir"
+                ]
+              },
+              {
+                "form": "değiştirdik",
+                "tokens": 5,
+                "pieces": [
+                  " de",
+                  "ği",
+                  "şt",
+                  "ird",
+                  "ik"
+                ]
+              },
+              {
+                "form": "değiştiremedik",
+                "tokens": 6,
+                "pieces": [
+                  " de",
+                  "ği",
+                  "şt",
+                  "ire",
+                  "med",
+                  "ik"
+                ]
+              },
+              {
+                "form": "değiştiremediklerimiz",
+                "tokens": 9,
+                "pieces": [
+                  " de",
+                  "ği",
+                  "şt",
+                  "ire",
+                  "med",
+                  "ik",
+                  "ler",
+                  "im",
+                  "iz"
+                ]
+              },
+              {
+                "form": "değiştiremediklerimizden",
+                "tokens": 10,
+                "pieces": [
+                  " de",
+                  "ği",
+                  "şt",
+                  "ire",
+                  "med",
+                  "ik",
+                  "ler",
+                  "im",
+                  "iz",
+                  "den"
+                ]
+              }
+            ],
+            "tokensPerStep": 1.75
+          },
+          {
+            "gloss": "test → was it not tested?",
+            "steps": [
+              {
+                "form": "test",
+                "tokens": 1,
+                "pieces": [
+                  " test"
+                ]
+              },
+              {
+                "form": "testler",
+                "tokens": 2,
+                "pieces": [
+                  " test",
+                  "ler"
+                ]
+              },
+              {
+                "form": "test edil",
+                "tokens": 3,
+                "pieces": [
+                  " test",
+                  " ed",
+                  "il"
+                ]
+              },
+              {
+                "form": "test edilmedi",
+                "tokens": 4,
+                "pieces": [
+                  " test",
+                  " ed",
+                  "il",
+                  "medi"
+                ]
+              },
+              {
+                "form": "test edilmedi mi",
+                "tokens": 5,
+                "pieces": [
+                  " test",
+                  " ed",
+                  "il",
+                  "medi",
+                  " mi"
+                ]
+              }
+            ],
+            "tokensPerStep": 1
+          }
+        ],
+        "foldSavingPercent": 7.616521409624858
+      },
+      "ratio": 1.924872355944566,
+      "taxPercent": 92.48723559445659
+    },
+    {
+      "id": "r50k_base",
+      "displayName": "OpenAI r50k_base (GPT-2 style)",
+      "approximates": "GPT-3 era / GPT-2 vocabulary; included as a legacy baseline",
+      "turkishTokens": 3437,
+      "englishTokens": 1390,
+      "medianPairRatio": 2.4,
+      "p90PairRatio": 3.3701298701298708,
+      "turkishTokensPerWord": 4.043529411764706,
+      "englishTokensPerWord": 1.1374795417348609,
+      "turkishCharactersPerToken": 1.9522839685772475,
+      "englishCharactersPerToken": 5.030935251798561,
+      "categories": [
+        {
+          "category": "ai",
+          "turkishTokens": 1169,
+          "englishTokens": 437,
+          "ratio": 2.675057208237986
+        },
+        {
+          "category": "everyday",
+          "turkishTokens": 843,
+          "englishTokens": 423,
+          "ratio": 1.9929078014184398
+        },
+        {
+          "category": "software",
+          "turkishTokens": 1425,
+          "englishTokens": 530,
+          "ratio": 2.688679245283019
+        }
+      ],
+      "breakdown": {
+        "tokenizerId": "r50k_base",
+        "originalTokens": 3437,
+        "foldedTokens": 2769,
+        "tokensPerWordWithSpecialLetters": 5.041958041958042,
+        "tokensPerWordWithoutSpecialLetters": 2.7030878859857483,
+        "wordsWithSpecialLetters": 429,
+        "wordsWithoutSpecialLetters": 421,
+        "letters": [
+          {
+            "letter": "ç",
+            "words": 91,
+            "tokensOriginal": 443,
+            "tokensFolded": 281,
+            "extraTokensPerWord": 1.7802197802197801
+          },
+          {
+            "letter": "ğ",
+            "words": 64,
+            "tokensOriginal": 371,
+            "tokensFolded": 257,
+            "extraTokensPerWord": 1.78125
+          },
+          {
+            "letter": "ı",
+            "words": 196,
+            "tokensOriginal": 1100,
+            "tokensFolded": 754,
+            "extraTokensPerWord": 1.7653061224489797
+          },
+          {
+            "letter": "ö",
+            "words": 42,
+            "tokensOriginal": 194,
+            "tokensFolded": 118,
+            "extraTokensPerWord": 1.8095238095238095
+          },
+          {
+            "letter": "ş",
+            "words": 80,
+            "tokensOriginal": 476,
+            "tokensFolded": 302,
+            "extraTokensPerWord": 2.175
+          },
+          {
+            "letter": "ü",
+            "words": 84,
+            "tokensOriginal": 429,
+            "tokensFolded": 278,
+            "extraTokensPerWord": 1.7976190476190477
+          },
+          {
+            "letter": "İ",
+            "words": 3,
+            "tokensOriginal": 13,
+            "tokensFolded": 9,
+            "extraTokensPerWord": 1.3333333333333333
+          }
+        ],
+        "ladders": [
+          {
+            "gloss": "house → from our houses",
+            "steps": [
+              {
+                "form": "ev",
+                "tokens": 1,
+                "pieces": [
+                  " ev"
+                ]
+              },
+              {
+                "form": "evler",
+                "tokens": 2,
+                "pieces": [
+                  " ev",
+                  "ler"
+                ]
+              },
+              {
+                "form": "evlerimiz",
+                "tokens": 4,
+                "pieces": [
+                  " ev",
+                  "ler",
+                  "im",
+                  "iz"
+                ]
+              },
+              {
+                "form": "evlerimizden",
+                "tokens": 5,
+                "pieces": [
+                  " ev",
+                  "ler",
+                  "im",
+                  "iz",
+                  "den"
+                ]
+              },
+              {
+                "form": "evlerimizdekiler",
+                "tokens": 7,
+                "pieces": [
+                  " ev",
+                  "ler",
+                  "im",
+                  "iz",
+                  "d",
+                  "ek",
+                  "iler"
+                ]
+              }
+            ],
+            "tokensPerStep": 1.5
+          },
+          {
+            "gloss": "software → from our developers",
+            "steps": [
+              {
+                "form": "yazılım",
+                "tokens": 6,
+                "pieces": [
+                  " y",
+                  "az",
+                  "ı",
+                  "l",
+                  "ı",
+                  "m"
+                ]
+              },
+              {
+                "form": "yazılımcı",
+                "tokens": 7,
+                "pieces": [
+                  " y",
+                  "az",
+                  "ı",
+                  "l",
+                  "ı",
+                  "mc",
+                  "ı"
+                ]
+              },
+              {
+                "form": "yazılımcılar",
+                "tokens": 8,
+                "pieces": [
+                  " y",
+                  "az",
+                  "ı",
+                  "l",
+                  "ı",
+                  "mc",
+                  "ı",
+                  "lar"
+                ]
+              },
+              {
+                "form": "yazılımcılarımız",
+                "tokens": 12,
+                "pieces": [
+                  " y",
+                  "az",
+                  "ı",
+                  "l",
+                  "ı",
+                  "mc",
+                  "ı",
+                  "lar",
+                  "ı",
+                  "m",
+                  "ı",
+                  "z"
+                ]
+              },
+              {
+                "form": "yazılımcılarımızdan",
+                "tokens": 13,
+                "pieces": [
+                  " y",
+                  "az",
+                  "ı",
+                  "l",
+                  "ı",
+                  "mc",
+                  "ı",
+                  "lar",
+                  "ı",
+                  "m",
+                  "ı",
+                  "z",
+                  "dan"
+                ]
+              }
+            ],
+            "tokensPerStep": 1.75
+          },
+          {
+            "gloss": "model → from our models",
+            "steps": [
+              {
+                "form": "model",
+                "tokens": 1,
+                "pieces": [
+                  " model"
+                ]
+              },
+              {
+                "form": "modeller",
+                "tokens": 2,
+                "pieces": [
+                  " mod",
+                  "eller"
+                ]
+              },
+              {
+                "form": "modellerimiz",
+                "tokens": 4,
+                "pieces": [
+                  " mod",
+                  "eller",
+                  "im",
+                  "iz"
+                ]
+              },
+              {
+                "form": "modellerimizden",
+                "tokens": 5,
+                "pieces": [
+                  " mod",
+                  "eller",
+                  "im",
+                  "iz",
+                  "den"
+                ]
+              },
+              {
+                "form": "modellerimizdeki",
+                "tokens": 6,
+                "pieces": [
+                  " mod",
+                  "eller",
+                  "im",
+                  "iz",
+                  "d",
+                  "eki"
+                ]
+              }
+            ],
+            "tokensPerStep": 1.25
+          },
+          {
+            "gloss": "run → runnability",
+            "steps": [
+              {
+                "form": "çalıştır",
+                "tokens": 8,
+                "pieces": [
+                  " ç",
+                  "",
+                  "al",
+                  "ı",
+                  "ş",
+                  "t",
+                  "ı",
+                  "r"
+                ]
+              },
+              {
+                "form": "çalıştırıl",
+                "tokens": 10,
+                "pieces": [
+                  " ç",
+                  "",
+                  "al",
+                  "ı",
+                  "ş",
+                  "t",
+                  "ı",
+                  "r",
+                  "ı",
+                  "l"
+                ]
+              },
+              {
+                "form": "çalıştırılabil",
+                "tokens": 11,
+                "pieces": [
+                  " ç",
+                  "",
+                  "al",
+                  "ı",
+                  "ş",
+                  "t",
+                  "ı",
+                  "r",
+                  "ı",
+                  "l",
+                  "abil"
+                ]
+              },
+              {
+                "form": "çalıştırılabilir",
+                "tokens": 12,
+                "pieces": [
+                  " ç",
+                  "",
+                  "al",
+                  "ı",
+                  "ş",
+                  "t",
+                  "ı",
+                  "r",
+                  "ı",
+                  "l",
+                  "abil",
+                  "ir"
+                ]
+              },
+              {
+                "form": "çalıştırılabilirlik",
+                "tokens": 13,
+                "pieces": [
+                  " ç",
+                  "",
+                  "al",
+                  "ı",
+                  "ş",
+                  "t",
+                  "ı",
+                  "r",
+                  "ı",
+                  "l",
+                  "abil",
+                  "irl",
+                  "ik"
+                ]
+              }
+            ],
+            "tokensPerStep": 1.25
+          },
+          {
+            "gloss": "change → the ones we could not change",
+            "steps": [
+              {
+                "form": "değiştir",
+                "tokens": 6,
+                "pieces": [
+                  " de",
+                  "ğ",
+                  "i",
+                  "ş",
+                  "t",
+                  "ir"
+                ]
+              },
+              {
+                "form": "değiştirdik",
+                "tokens": 7,
+                "pieces": [
+                  " de",
+                  "ğ",
+                  "i",
+                  "ş",
+                  "t",
+                  "ird",
+                  "ik"
+                ]
+              },
+              {
+                "form": "değiştiremedik",
+                "tokens": 8,
+                "pieces": [
+                  " de",
+                  "ğ",
+                  "i",
+                  "ş",
+                  "t",
+                  "ire",
+                  "med",
+                  "ik"
+                ]
+              },
+              {
+                "form": "değiştiremediklerimiz",
+                "tokens": 11,
+                "pieces": [
+                  " de",
+                  "ğ",
+                  "i",
+                  "ş",
+                  "t",
+                  "ire",
+                  "med",
+                  "ik",
+                  "ler",
+                  "im",
+                  "iz"
+                ]
+              },
+              {
+                "form": "değiştiremediklerimizden",
+                "tokens": 12,
+                "pieces": [
+                  " de",
+                  "ğ",
+                  "i",
+                  "ş",
+                  "t",
+                  "ire",
+                  "med",
+                  "ik",
+                  "ler",
+                  "im",
+                  "iz",
+                  "den"
+                ]
+              }
+            ],
+            "tokensPerStep": 1.5
+          },
+          {
+            "gloss": "test → was it not tested?",
+            "steps": [
+              {
+                "form": "test",
+                "tokens": 1,
+                "pieces": [
+                  " test"
+                ]
+              },
+              {
+                "form": "testler",
+                "tokens": 2,
+                "pieces": [
+                  " test",
+                  "ler"
+                ]
+              },
+              {
+                "form": "test edil",
+                "tokens": 3,
+                "pieces": [
+                  " test",
+                  " ed",
+                  "il"
+                ]
+              },
+              {
+                "form": "test edilmedi",
+                "tokens": 4,
+                "pieces": [
+                  " test",
+                  " ed",
+                  "il",
+                  "medi"
+                ]
+              },
+              {
+                "form": "test edilmedi mi",
+                "tokens": 5,
+                "pieces": [
+                  " test",
+                  " ed",
+                  "il",
+                  "medi",
+                  " mi"
+                ]
+              }
+            ],
+            "tokensPerStep": 1
+          }
+        ],
+        "foldSavingPercent": 19.435554262438174
+      },
+      "ratio": 2.472661870503597,
+      "taxPercent": 147.26618705035972
+    },
+    {
+      "id": "mistral_tekken_v3",
+      "displayName": "Mistral Tekken v3 (tekken_240911)",
+      "approximates": "Mistral NeMo / Pixtral era models; newer Mistral releases may use later Tekken revisions",
+      "turkishTokens": 2168,
+      "englishTokens": 1382,
+      "medianPairRatio": 1.5454545454545454,
+      "p90PairRatio": 2.076923076923077,
+      "turkishTokensPerWord": 2.550588235294118,
+      "englishTokensPerWord": 1.1309328968903436,
+      "turkishCharactersPerToken": 3.0950184501845017,
+      "englishCharactersPerToken": 5.060057887120116,
+      "categories": [
+        {
+          "category": "ai",
+          "turkishTokens": 700,
+          "englishTokens": 430,
+          "ratio": 1.627906976744186
+        },
+        {
+          "category": "everyday",
+          "turkishTokens": 577,
+          "englishTokens": 427,
+          "ratio": 1.351288056206089
+        },
+        {
+          "category": "software",
+          "turkishTokens": 891,
+          "englishTokens": 525,
+          "ratio": 1.697142857142857
+        }
+      ],
+      "breakdown": {
+        "tokenizerId": "mistral_tekken_v3",
+        "originalTokens": 2168,
+        "foldedTokens": 2241,
+        "tokensPerWordWithSpecialLetters": 2.7762237762237763,
+        "tokensPerWordWithoutSpecialLetters": 1.9762470308788598,
+        "wordsWithSpecialLetters": 429,
+        "wordsWithoutSpecialLetters": 421,
+        "letters": [
+          {
+            "letter": "ç",
+            "words": 91,
+            "tokensOriginal": 197,
+            "tokensFolded": 257,
+            "extraTokensPerWord": -0.6593406593406593
+          },
+          {
+            "letter": "ğ",
+            "words": 64,
+            "tokensOriginal": 212,
+            "tokensFolded": 217,
+            "extraTokensPerWord": -0.078125
+          },
+          {
+            "letter": "ı",
+            "words": 196,
+            "tokensOriginal": 583,
+            "tokensFolded": 610,
+            "extraTokensPerWord": -0.1377551020408163
+          },
+          {
+            "letter": "ö",
+            "words": 42,
+            "tokensOriginal": 104,
+            "tokensFolded": 108,
+            "extraTokensPerWord": -0.09523809523809523
+          },
+          {
+            "letter": "ş",
+            "words": 80,
+            "tokensOriginal": 250,
+            "tokensFolded": 262,
+            "extraTokensPerWord": -0.15
+          },
+          {
+            "letter": "ü",
+            "words": 84,
+            "tokensOriginal": 235,
+            "tokensFolded": 245,
+            "extraTokensPerWord": -0.11904761904761904
+          },
+          {
+            "letter": "İ",
+            "words": 3,
+            "tokensOriginal": 7,
+            "tokensFolded": 8,
+            "extraTokensPerWord": -0.3333333333333333
+          }
+        ],
+        "ladders": [
+          {
+            "gloss": "house → from our houses",
+            "steps": [
+              {
+                "form": "ev",
+                "tokens": 1,
+                "pieces": [
+                  " ev"
+                ]
+              },
+              {
+                "form": "evler",
+                "tokens": 2,
+                "pieces": [
+                  " ev",
+                  "ler"
+                ]
+              },
+              {
+                "form": "evlerimiz",
+                "tokens": 4,
+                "pieces": [
+                  " ev",
+                  "ler",
+                  "im",
+                  "iz"
+                ]
+              },
+              {
+                "form": "evlerimizden",
+                "tokens": 5,
+                "pieces": [
+                  " ev",
+                  "ler",
+                  "im",
+                  "iz",
+                  "den"
+                ]
+              },
+              {
+                "form": "evlerimizdekiler",
+                "tokens": 6,
+                "pieces": [
+                  " ev",
+                  "ler",
+                  "im",
+                  "iz",
+                  "dek",
+                  "iler"
+                ]
+              }
+            ],
+            "tokensPerStep": 1.25
+          },
+          {
+            "gloss": "software → from our developers",
+            "steps": [
+              {
+                "form": "yazılım",
+                "tokens": 3,
+                "pieces": [
+                  " yaz",
+                  "ıl",
+                  "ım"
+                ]
+              },
+              {
+                "form": "yazılımcı",
+                "tokens": 3,
+                "pieces": [
+                  " yaz",
+                  "ıl",
+                  "ımcı"
+                ]
+              },
+              {
+                "form": "yazılımcılar",
+                "tokens": 5,
+                "pieces": [
+                  " yaz",
+                  "ıl",
+                  "ım",
+                  "c",
+                  "ılar"
+                ]
+              },
+              {
+                "form": "yazılımcılarımız",
+                "tokens": 6,
+                "pieces": [
+                  " yaz",
+                  "ıl",
+                  "ımcı",
+                  "ları",
+                  "m",
+                  "ız"
+                ]
+              },
+              {
+                "form": "yazılımcılarımızdan",
+                "tokens": 8,
+                "pieces": [
+                  " yaz",
+                  "ıl",
+                  "ımcı",
+                  "ları",
+                  "m",
+                  "ı",
+                  "zd",
+                  "an"
+                ]
+              }
+            ],
+            "tokensPerStep": 1.25
+          },
+          {
+            "gloss": "model → from our models",
+            "steps": [
+              {
+                "form": "model",
+                "tokens": 1,
+                "pieces": [
+                  " model"
+                ]
+              },
+              {
+                "form": "modeller",
+                "tokens": 2,
+                "pieces": [
+                  " mod",
+                  "eller"
+                ]
+              },
+              {
+                "form": "modellerimiz",
+                "tokens": 4,
+                "pieces": [
+                  " mod",
+                  "eller",
+                  "im",
+                  "iz"
+                ]
+              },
+              {
+                "form": "modellerimizden",
+                "tokens": 5,
+                "pieces": [
+                  " mod",
+                  "eller",
+                  "im",
+                  "iz",
+                  "den"
+                ]
+              },
+              {
+                "form": "modellerimizdeki",
+                "tokens": 5,
+                "pieces": [
+                  " mod",
+                  "eller",
+                  "im",
+                  "iz",
+                  "deki"
+                ]
+              }
+            ],
+            "tokensPerStep": 1
+          },
+          {
+            "gloss": "run → runnability",
+            "steps": [
+              {
+                "form": "çalıştır",
+                "tokens": 2,
+                "pieces": [
+                  " çalış",
+                  "tır"
+                ]
+              },
+              {
+                "form": "çalıştırıl",
+                "tokens": 3,
+                "pieces": [
+                  " çalış",
+                  "tır",
+                  "ıl"
+                ]
+              },
+              {
+                "form": "çalıştırılabil",
+                "tokens": 4,
+                "pieces": [
+                  " çalış",
+                  "tır",
+                  "ıl",
+                  "abil"
+                ]
+              },
+              {
+                "form": "çalıştırılabilir",
+                "tokens": 4,
+                "pieces": [
+                  " çalış",
+                  "tır",
+                  "ıl",
+                  "abilir"
+                ]
+              },
+              {
+                "form": "çalıştırılabilirlik",
+                "tokens": 6,
+                "pieces": [
+                  " çalış",
+                  "tır",
+                  "ıl",
+                  "abil",
+                  "irl",
+                  "ik"
+                ]
+              }
+            ],
+            "tokensPerStep": 1
+          },
+          {
+            "gloss": "change → the ones we could not change",
+            "steps": [
+              {
+                "form": "değiştir",
+                "tokens": 2,
+                "pieces": [
+                  " deği",
+                  "ştir"
+                ]
+              },
+              {
+                "form": "değiştirdik",
+                "tokens": 4,
+                "pieces": [
+                  " deği",
+                  "şt",
+                  "ird",
+                  "ik"
+                ]
+              },
+              {
+                "form": "değiştiremedik",
+                "tokens": 5,
+                "pieces": [
+                  " deği",
+                  "şt",
+                  "ire",
+                  "med",
+                  "ik"
+                ]
+              },
+              {
+                "form": "değiştiremediklerimiz",
+                "tokens": 8,
+                "pieces": [
+                  " deği",
+                  "şt",
+                  "ire",
+                  "med",
+                  "ik",
+                  "ler",
+                  "im",
+                  "iz"
+                ]
+              },
+              {
+                "form": "değiştiremediklerimizden",
+                "tokens": 9,
+                "pieces": [
+                  " deği",
+                  "şt",
+                  "ire",
+                  "med",
+                  "ik",
+                  "ler",
+                  "im",
+                  "iz",
+                  "den"
+                ]
+              }
+            ],
+            "tokensPerStep": 1.75
+          },
+          {
+            "gloss": "test → was it not tested?",
+            "steps": [
+              {
+                "form": "test",
+                "tokens": 1,
+                "pieces": [
+                  " test"
+                ]
+              },
+              {
+                "form": "testler",
+                "tokens": 2,
+                "pieces": [
+                  " test",
+                  "ler"
+                ]
+              },
+              {
+                "form": "test edil",
+                "tokens": 2,
+                "pieces": [
+                  " test",
+                  " edil"
+                ]
+              },
+              {
+                "form": "test edilmedi",
+                "tokens": 3,
+                "pieces": [
+                  " test",
+                  " edil",
+                  "medi"
+                ]
+              },
+              {
+                "form": "test edilmedi mi",
+                "tokens": 4,
+                "pieces": [
+                  " test",
+                  " edil",
+                  "medi",
+                  " mi"
+                ]
+              }
+            ],
+            "tokensPerStep": 0.75
+          }
+        ],
+        "foldSavingPercent": -3.367158671586716
+      },
+      "ratio": 1.568740955137482,
+      "taxPercent": 56.8740955137482
+    },
+    {
+      "id": "mistral_sp_v1",
+      "displayName": "Mistral SentencePiece v1 (32k)",
+      "approximates": "Mistral 7B v0.1 / Mixtral 8x7B v0.1; also a rough stand-in for 32k SentencePiece vocabularies such as Llama 2",
+      "turkishTokens": 3371,
+      "englishTokens": 1444,
+      "medianPairRatio": 2.322916666666667,
+      "p90PairRatio": 3.1700000000000004,
+      "turkishTokensPerWord": 3.9658823529411764,
+      "englishTokensPerWord": 1.1816693944353518,
+      "turkishCharactersPerToken": 1.9905072678730347,
+      "englishCharactersPerToken": 4.842797783933518,
+      "categories": [
+        {
+          "category": "ai",
+          "turkishTokens": 1135,
+          "englishTokens": 452,
+          "ratio": 2.5110619469026547
+        },
+        {
+          "category": "everyday",
+          "turkishTokens": 826,
+          "englishTokens": 441,
+          "ratio": 1.873015873015873
+        },
+        {
+          "category": "software",
+          "turkishTokens": 1410,
+          "englishTokens": 551,
+          "ratio": 2.558983666061706
+        }
+      ],
+      "breakdown": {
+        "tokenizerId": "mistral_sp_v1",
+        "originalTokens": 3371,
+        "foldedTokens": 2768,
+        "tokensPerWordWithSpecialLetters": 5.808857808857809,
+        "tokensPerWordWithoutSpecialLetters": 3.705463182897862,
+        "wordsWithSpecialLetters": 429,
+        "wordsWithoutSpecialLetters": 421,
+        "letters": [
+          {
+            "letter": "ç",
+            "words": 91,
+            "tokensOriginal": 505,
+            "tokensFolded": 377,
+            "extraTokensPerWord": 1.4065934065934067
+          },
+          {
+            "letter": "ğ",
+            "words": 64,
+            "tokensOriginal": 421,
+            "tokensFolded": 313,
+            "extraTokensPerWord": 1.6875
+          },
+          {
+            "letter": "ı",
+            "words": 196,
+            "tokensOriginal": 1275,
+            "tokensFolded": 958,
+            "extraTokensPerWord": 1.6173469387755102
+          },
+          {
+            "letter": "ö",
+            "words": 42,
+            "tokensOriginal": 202,
+            "tokensFolded": 163,
+            "extraTokensPerWord": 0.9285714285714286
+          },
+          {
+            "letter": "ş",
+            "words": 80,
+            "tokensOriginal": 536,
+            "tokensFolded": 386,
+            "extraTokensPerWord": 1.875
+          },
+          {
+            "letter": "ü",
+            "words": 84,
+            "tokensOriginal": 477,
+            "tokensFolded": 362,
+            "extraTokensPerWord": 1.369047619047619
+          },
+          {
+            "letter": "İ",
+            "words": 3,
+            "tokensOriginal": 15,
+            "tokensFolded": 12,
+            "extraTokensPerWord": 1
+          }
+        ],
+        "ladders": [
+          {
+            "gloss": "house → from our houses",
+            "steps": [
+              {
+                "form": "ev",
+                "tokens": 2,
+                "pieces": [
+                  "▁",
+                  "▁ev"
+                ]
+              },
+              {
+                "form": "evler",
+                "tokens": 3,
+                "pieces": [
+                  "▁",
+                  "▁ev",
+                  "ler"
+                ]
+              },
+              {
+                "form": "evlerimiz",
+                "tokens": 5,
+                "pieces": [
+                  "▁",
+                  "▁ev",
+                  "ler",
+                  "im",
+                  "iz"
+                ]
+              },
+              {
+                "form": "evlerimizden",
+                "tokens": 6,
+                "pieces": [
+                  "▁",
+                  "▁ev",
+                  "ler",
+                  "im",
+                  "iz",
+                  "den"
+                ]
+              },
+              {
+                "form": "evlerimizdekiler",
+                "tokens": 8,
+                "pieces": [
+                  "▁",
+                  "▁ev",
+                  "ler",
+                  "im",
+                  "iz",
+                  "de",
+                  "k",
+                  "iler"
+                ]
+              }
+            ],
+            "tokensPerStep": 1.5
+          },
+          {
+            "gloss": "software → from our developers",
+            "steps": [
+              {
+                "form": "yazılım",
+                "tokens": 7,
+                "pieces": [
+                  "▁",
+                  "▁y",
+                  "az",
+                  "ı",
+                  "l",
+                  "ı",
+                  "m"
+                ]
+              },
+              {
+                "form": "yazılımcı",
+                "tokens": 8,
+                "pieces": [
+                  "▁",
+                  "▁y",
+                  "az",
+                  "ı",
+                  "l",
+                  "ı",
+                  "mc",
+                  "ı"
+                ]
+              },
+              {
+                "form": "yazılımcılar",
+                "tokens": 9,
+                "pieces": [
+                  "▁",
+                  "▁y",
+                  "az",
+                  "ı",
+                  "l",
+                  "ı",
+                  "mc",
+                  "ı",
+                  "lar"
+                ]
+              },
+              {
+                "form": "yazılımcılarımız",
+                "tokens": 13,
+                "pieces": [
+                  "▁",
+                  "▁y",
+                  "az",
+                  "ı",
+                  "l",
+                  "ı",
+                  "mc",
+                  "ı",
+                  "lar",
+                  "ı",
+                  "m",
+                  "ı",
+                  "z"
+                ]
+              },
+              {
+                "form": "yazılımcılarımızdan",
+                "tokens": 14,
+                "pieces": [
+                  "▁",
+                  "▁y",
+                  "az",
+                  "ı",
+                  "l",
+                  "ı",
+                  "mc",
+                  "ı",
+                  "lar",
+                  "ı",
+                  "m",
+                  "ı",
+                  "zd",
+                  "an"
+                ]
+              }
+            ],
+            "tokensPerStep": 1.75
+          },
+          {
+            "gloss": "model → from our models",
+            "steps": [
+              {
+                "form": "model",
+                "tokens": 2,
+                "pieces": [
+                  "▁",
+                  "▁model"
+                ]
+              },
+              {
+                "form": "modeller",
+                "tokens": 3,
+                "pieces": [
+                  "▁",
+                  "▁mod",
+                  "eller"
+                ]
+              },
+              {
+                "form": "modellerimiz",
+                "tokens": 5,
+                "pieces": [
+                  "▁",
+                  "▁mod",
+                  "eller",
+                  "im",
+                  "iz"
+                ]
+              },
+              {
+                "form": "modellerimizden",
+                "tokens": 6,
+                "pieces": [
+                  "▁",
+                  "▁mod",
+                  "eller",
+                  "im",
+                  "iz",
+                  "den"
+                ]
+              },
+              {
+                "form": "modellerimizdeki",
+                "tokens": 7,
+                "pieces": [
+                  "▁",
+                  "▁mod",
+                  "eller",
+                  "im",
+                  "iz",
+                  "de",
+                  "ki"
+                ]
+              }
+            ],
+            "tokensPerStep": 1.25
+          },
+          {
+            "gloss": "run → runnability",
+            "steps": [
+              {
+                "form": "çalıştır",
+                "tokens": 8,
+                "pieces": [
+                  "▁▁",
+                  "ç",
+                  "al",
+                  "ı",
+                  "ş",
+                  "t",
+                  "ı",
+                  "r"
+                ]
+              },
+              {
+                "form": "çalıştırıl",
+                "tokens": 10,
+                "pieces": [
+                  "▁▁",
+                  "ç",
+                  "al",
+                  "ı",
+                  "ş",
+                  "t",
+                  "ı",
+                  "r",
+                  "ı",
+                  "l"
+                ]
+              },
+              {
+                "form": "çalıştırılabil",
+                "tokens": 11,
+                "pieces": [
+                  "▁▁",
+                  "ç",
+                  "al",
+                  "ı",
+                  "ş",
+                  "t",
+                  "ı",
+                  "r",
+                  "ı",
+                  "l",
+                  "abil"
+                ]
+              },
+              {
+                "form": "çalıştırılabilir",
+                "tokens": 12,
+                "pieces": [
+                  "▁▁",
+                  "ç",
+                  "al",
+                  "ı",
+                  "ş",
+                  "t",
+                  "ı",
+                  "r",
+                  "ı",
+                  "l",
+                  "abil",
+                  "ir"
+                ]
+              },
+              {
+                "form": "çalıştırılabilirlik",
+                "tokens": 13,
+                "pieces": [
+                  "▁▁",
+                  "ç",
+                  "al",
+                  "ı",
+                  "ş",
+                  "t",
+                  "ı",
+                  "r",
+                  "ı",
+                  "l",
+                  "abil",
+                  "irl",
+                  "ik"
+                ]
+              }
+            ],
+            "tokensPerStep": 1.25
+          },
+          {
+            "gloss": "change → the ones we could not change",
+            "steps": [
+              {
+                "form": "değiştir",
+                "tokens": 7,
+                "pieces": [
+                  "▁",
+                  "▁de",
+                  "ğ",
+                  "i",
+                  "ş",
+                  "t",
+                  "ir"
+                ]
+              },
+              {
+                "form": "değiştirdik",
+                "tokens": 8,
+                "pieces": [
+                  "▁",
+                  "▁de",
+                  "ğ",
+                  "i",
+                  "ş",
+                  "t",
+                  "ird",
+                  "ik"
+                ]
+              },
+              {
+                "form": "değiştiremedik",
+                "tokens": 9,
+                "pieces": [
+                  "▁",
+                  "▁de",
+                  "ğ",
+                  "i",
+                  "ş",
+                  "t",
+                  "ire",
+                  "med",
+                  "ik"
+                ]
+              },
+              {
+                "form": "değiştiremediklerimiz",
+                "tokens": 12,
+                "pieces": [
+                  "▁",
+                  "▁de",
+                  "ğ",
+                  "i",
+                  "ş",
+                  "t",
+                  "ire",
+                  "med",
+                  "ik",
+                  "ler",
+                  "im",
+                  "iz"
+                ]
+              },
+              {
+                "form": "değiştiremediklerimizden",
+                "tokens": 13,
+                "pieces": [
+                  "▁",
+                  "▁de",
+                  "ğ",
+                  "i",
+                  "ş",
+                  "t",
+                  "ire",
+                  "med",
+                  "ik",
+                  "ler",
+                  "im",
+                  "iz",
+                  "den"
+                ]
+              }
+            ],
+            "tokensPerStep": 1.5
+          },
+          {
+            "gloss": "test → was it not tested?",
+            "steps": [
+              {
+                "form": "test",
+                "tokens": 2,
+                "pieces": [
+                  "▁",
+                  "▁test"
+                ]
+              },
+              {
+                "form": "testler",
+                "tokens": 3,
+                "pieces": [
+                  "▁",
+                  "▁test",
+                  "ler"
+                ]
+              },
+              {
+                "form": "test edil",
+                "tokens": 4,
+                "pieces": [
+                  "▁",
+                  "▁test",
+                  "▁ed",
+                  "il"
+                ]
+              },
+              {
+                "form": "test edilmedi",
+                "tokens": 5,
+                "pieces": [
+                  "▁",
+                  "▁test",
+                  "▁ed",
+                  "il",
+                  "medi"
+                ]
+              },
+              {
+                "form": "test edilmedi mi",
+                "tokens": 6,
+                "pieces": [
+                  "▁",
+                  "▁test",
+                  "▁ed",
+                  "il",
+                  "medi",
+                  "▁mi"
+                ]
+              }
+            ],
+            "tokensPerStep": 1
+          }
+        ],
+        "foldSavingPercent": 17.887867101750224
+      },
+      "ratio": 2.3344875346260388,
+      "taxPercent": 133.44875346260386
+    }
+  ],
+  "costs": [
+    {
+      "model": "gpt-4o",
+      "tokenizer": "o200k_base",
+      "inputPerMillion": 2.50,
+      "lastChecked": "2025-04-14",
+      "example": true,
+      "turkishCostPerMillionWords": 5.6823529411764750,
+      "englishCostPerMillionWords": 2.7966448445171750,
+      "sameContentRatio": 1.4133138258961229,
+      "surchargePerMillionEnglishWordsOfContent": 1.1558919803600616454476394125
+    },
+    {
+      "model": "gpt-4o-mini",
+      "tokenizer": "o200k_base",
+      "inputPerMillion": 0.15,
+      "lastChecked": "2025-04-14",
+      "example": true,
+      "turkishCostPerMillionWords": 0.3409411764705885,
+      "englishCostPerMillionWords": 0.1677986906710305,
+      "sameContentRatio": 1.4133138258961229,
+      "surchargePerMillionEnglishWordsOfContent": 0.0693535188216036987268583648
+    },
+    {
+      "model": "gpt-4.1",
+      "tokenizer": "o200k_base",
+      "inputPerMillion": 2.00,
+      "lastChecked": "2025-04-14",
+      "example": true,
+      "turkishCostPerMillionWords": 4.5458823529411800,
+      "englishCostPerMillionWords": 2.2373158756137400,
+      "sameContentRatio": 1.4133138258961229,
+      "surchargePerMillionEnglishWordsOfContent": 0.9247135842880493163581115300
+    },
+    {
+      "model": "gpt-4-turbo",
+      "tokenizer": "cl100k_base",
+      "inputPerMillion": 10.00,
+      "lastChecked": "2025-04-14",
+      "example": true,
+      "turkishCostPerMillionWords": 31.0470588235294000,
+      "englishCostPerMillionWords": 11.2193126022913000,
+      "sameContentRatio": 1.924872355944566,
+      "surchargePerMillionEnglishWordsOfContent": 10.376432078559714254507384076
+    },
+    {
+      "model": "my-model (edit me)",
+      "tokenizer": "mistral_tekken_v3",
+      "inputPerMillion": 1.00,
+      "example": true,
+      "turkishCostPerMillionWords": 2.5505882352941200,
+      "englishCostPerMillionWords": 1.1309328968903400,
+      "sameContentRatio": 1.568740955137482,
+      "surchargePerMillionEnglishWordsOfContent": 0.6432078559738114184049777239
+    }
+  ],
+  "skippedPriceRows": [],
+  "pairs": [
+    {
+      "id": "sw-001",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 17,
+        "cl100k_base": 27,
+        "r50k_base": 41,
+        "mistral_tekken_v3": 21,
+        "mistral_sp_v1": 40
+      },
+      "english": {
+        "o200k_base": 11,
+        "cl100k_base": 11,
+        "r50k_base": 11,
+        "mistral_tekken_v3": 11,
+        "mistral_sp_v1": 11
+      }
+    },
+    {
+      "id": "sw-002",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 15,
+        "cl100k_base": 23,
+        "r50k_base": 28,
+        "mistral_tekken_v3": 18,
+        "mistral_sp_v1": 29
+      },
+      "english": {
+        "o200k_base": 14,
+        "cl100k_base": 14,
+        "r50k_base": 14,
+        "mistral_tekken_v3": 14,
+        "mistral_sp_v1": 14
+      }
+    },
+    {
+      "id": "sw-003",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 17,
+        "cl100k_base": 25,
+        "r50k_base": 28,
+        "mistral_tekken_v3": 19,
+        "mistral_sp_v1": 27
+      },
+      "english": {
+        "o200k_base": 10,
+        "cl100k_base": 10,
+        "r50k_base": 10,
+        "mistral_tekken_v3": 10,
+        "mistral_sp_v1": 10
+      }
+    },
+    {
+      "id": "sw-004",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 19,
+        "cl100k_base": 25,
+        "r50k_base": 36,
+        "mistral_tekken_v3": 22,
+        "mistral_sp_v1": 35
+      },
+      "english": {
+        "o200k_base": 15,
+        "cl100k_base": 15,
+        "r50k_base": 15,
+        "mistral_tekken_v3": 15,
+        "mistral_sp_v1": 16
+      }
+    },
+    {
+      "id": "sw-005",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 17,
+        "cl100k_base": 25,
+        "r50k_base": 33,
+        "mistral_tekken_v3": 19,
+        "mistral_sp_v1": 30
+      },
+      "english": {
+        "o200k_base": 10,
+        "cl100k_base": 10,
+        "r50k_base": 10,
+        "mistral_tekken_v3": 10,
+        "mistral_sp_v1": 11
+      }
+    },
+    {
+      "id": "sw-006",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 23,
+        "cl100k_base": 27,
+        "r50k_base": 38,
+        "mistral_tekken_v3": 26,
+        "mistral_sp_v1": 39
+      },
+      "english": {
+        "o200k_base": 12,
+        "cl100k_base": 12,
+        "r50k_base": 13,
+        "mistral_tekken_v3": 12,
+        "mistral_sp_v1": 13
+      }
+    },
+    {
+      "id": "sw-007",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 21,
+        "cl100k_base": 29,
+        "r50k_base": 41,
+        "mistral_tekken_v3": 23,
+        "mistral_sp_v1": 40
+      },
+      "english": {
+        "o200k_base": 15,
+        "cl100k_base": 16,
+        "r50k_base": 16,
+        "mistral_tekken_v3": 16,
+        "mistral_sp_v1": 18
+      }
+    },
+    {
+      "id": "sw-008",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 20,
+        "cl100k_base": 27,
+        "r50k_base": 36,
+        "mistral_tekken_v3": 23,
+        "mistral_sp_v1": 38
+      },
+      "english": {
+        "o200k_base": 14,
+        "cl100k_base": 14,
+        "r50k_base": 16,
+        "mistral_tekken_v3": 14,
+        "mistral_sp_v1": 17
+      }
+    },
+    {
+      "id": "sw-009",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 20,
+        "cl100k_base": 28,
+        "r50k_base": 35,
+        "mistral_tekken_v3": 21,
+        "mistral_sp_v1": 36
+      },
+      "english": {
+        "o200k_base": 14,
+        "cl100k_base": 14,
+        "r50k_base": 15,
+        "mistral_tekken_v3": 14,
+        "mistral_sp_v1": 15
+      }
+    },
+    {
+      "id": "sw-010",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 20,
+        "cl100k_base": 35,
+        "r50k_base": 43,
+        "mistral_tekken_v3": 24,
+        "mistral_sp_v1": 43
+      },
+      "english": {
+        "o200k_base": 14,
+        "cl100k_base": 14,
+        "r50k_base": 15,
+        "mistral_tekken_v3": 15,
+        "mistral_sp_v1": 15
+      }
+    },
+    {
+      "id": "sw-011",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 17,
+        "cl100k_base": 25,
+        "r50k_base": 34,
+        "mistral_tekken_v3": 20,
+        "mistral_sp_v1": 34
+      },
+      "english": {
+        "o200k_base": 13,
+        "cl100k_base": 13,
+        "r50k_base": 13,
+        "mistral_tekken_v3": 13,
+        "mistral_sp_v1": 16
+      }
+    },
+    {
+      "id": "sw-012",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 24,
+        "cl100k_base": 33,
+        "r50k_base": 42,
+        "mistral_tekken_v3": 26,
+        "mistral_sp_v1": 41
+      },
+      "english": {
+        "o200k_base": 13,
+        "cl100k_base": 13,
+        "r50k_base": 13,
+        "mistral_tekken_v3": 13,
+        "mistral_sp_v1": 13
+      }
+    },
+    {
+      "id": "sw-013",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 21,
+        "cl100k_base": 27,
+        "r50k_base": 36,
+        "mistral_tekken_v3": 23,
+        "mistral_sp_v1": 35
+      },
+      "english": {
+        "o200k_base": 14,
+        "cl100k_base": 14,
+        "r50k_base": 14,
+        "mistral_tekken_v3": 14,
+        "mistral_sp_v1": 14
+      }
+    },
+    {
+      "id": "sw-014",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 21,
+        "cl100k_base": 30,
+        "r50k_base": 37,
+        "mistral_tekken_v3": 25,
+        "mistral_sp_v1": 33
+      },
+      "english": {
+        "o200k_base": 11,
+        "cl100k_base": 11,
+        "r50k_base": 11,
+        "mistral_tekken_v3": 11,
+        "mistral_sp_v1": 11
+      }
+    },
+    {
+      "id": "sw-015",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 17,
+        "cl100k_base": 25,
+        "r50k_base": 35,
+        "mistral_tekken_v3": 21,
+        "mistral_sp_v1": 34
+      },
+      "english": {
+        "o200k_base": 16,
+        "cl100k_base": 16,
+        "r50k_base": 16,
+        "mistral_tekken_v3": 16,
+        "mistral_sp_v1": 16
+      }
+    },
+    {
+      "id": "sw-016",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 18,
+        "cl100k_base": 23,
+        "r50k_base": 31,
+        "mistral_tekken_v3": 20,
+        "mistral_sp_v1": 32
+      },
+      "english": {
+        "o200k_base": 10,
+        "cl100k_base": 10,
+        "r50k_base": 10,
+        "mistral_tekken_v3": 10,
+        "mistral_sp_v1": 10
+      }
+    },
+    {
+      "id": "sw-017",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 21,
+        "cl100k_base": 24,
+        "r50k_base": 35,
+        "mistral_tekken_v3": 22,
+        "mistral_sp_v1": 34
+      },
+      "english": {
+        "o200k_base": 16,
+        "cl100k_base": 15,
+        "r50k_base": 16,
+        "mistral_tekken_v3": 16,
+        "mistral_sp_v1": 16
+      }
+    },
+    {
+      "id": "sw-018",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 21,
+        "cl100k_base": 29,
+        "r50k_base": 38,
+        "mistral_tekken_v3": 23,
+        "mistral_sp_v1": 40
+      },
+      "english": {
+        "o200k_base": 8,
+        "cl100k_base": 8,
+        "r50k_base": 8,
+        "mistral_tekken_v3": 8,
+        "mistral_sp_v1": 11
+      }
+    },
+    {
+      "id": "sw-019",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 20,
+        "cl100k_base": 24,
+        "r50k_base": 26,
+        "mistral_tekken_v3": 20,
+        "mistral_sp_v1": 27
+      },
+      "english": {
+        "o200k_base": 11,
+        "cl100k_base": 11,
+        "r50k_base": 11,
+        "mistral_tekken_v3": 11,
+        "mistral_sp_v1": 11
+      }
+    },
+    {
+      "id": "sw-020",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 20,
+        "cl100k_base": 27,
+        "r50k_base": 36,
+        "mistral_tekken_v3": 22,
+        "mistral_sp_v1": 36
+      },
+      "english": {
+        "o200k_base": 12,
+        "cl100k_base": 12,
+        "r50k_base": 12,
+        "mistral_tekken_v3": 12,
+        "mistral_sp_v1": 13
+      }
+    },
+    {
+      "id": "sw-021",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 24,
+        "cl100k_base": 29,
+        "r50k_base": 41,
+        "mistral_tekken_v3": 25,
+        "mistral_sp_v1": 40
+      },
+      "english": {
+        "o200k_base": 15,
+        "cl100k_base": 15,
+        "r50k_base": 16,
+        "mistral_tekken_v3": 15,
+        "mistral_sp_v1": 16
+      }
+    },
+    {
+      "id": "sw-022",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 19,
+        "cl100k_base": 25,
+        "r50k_base": 35,
+        "mistral_tekken_v3": 21,
+        "mistral_sp_v1": 35
+      },
+      "english": {
+        "o200k_base": 13,
+        "cl100k_base": 13,
+        "r50k_base": 13,
+        "mistral_tekken_v3": 13,
+        "mistral_sp_v1": 13
+      }
+    },
+    {
+      "id": "sw-023",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 21,
+        "cl100k_base": 31,
+        "r50k_base": 37,
+        "mistral_tekken_v3": 27,
+        "mistral_sp_v1": 38
+      },
+      "english": {
+        "o200k_base": 13,
+        "cl100k_base": 13,
+        "r50k_base": 13,
+        "mistral_tekken_v3": 13,
+        "mistral_sp_v1": 13
+      }
+    },
+    {
+      "id": "sw-024",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 22,
+        "cl100k_base": 26,
+        "r50k_base": 38,
+        "mistral_tekken_v3": 22,
+        "mistral_sp_v1": 38
+      },
+      "english": {
+        "o200k_base": 13,
+        "cl100k_base": 13,
+        "r50k_base": 13,
+        "mistral_tekken_v3": 13,
+        "mistral_sp_v1": 14
+      }
+    },
+    {
+      "id": "sw-025",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 18,
+        "cl100k_base": 24,
+        "r50k_base": 32,
+        "mistral_tekken_v3": 21,
+        "mistral_sp_v1": 33
+      },
+      "english": {
+        "o200k_base": 11,
+        "cl100k_base": 11,
+        "r50k_base": 11,
+        "mistral_tekken_v3": 11,
+        "mistral_sp_v1": 11
+      }
+    },
+    {
+      "id": "sw-026",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 18,
+        "cl100k_base": 25,
+        "r50k_base": 31,
+        "mistral_tekken_v3": 21,
+        "mistral_sp_v1": 30
+      },
+      "english": {
+        "o200k_base": 16,
+        "cl100k_base": 16,
+        "r50k_base": 16,
+        "mistral_tekken_v3": 16,
+        "mistral_sp_v1": 17
+      }
+    },
+    {
+      "id": "sw-027",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 20,
+        "cl100k_base": 27,
+        "r50k_base": 41,
+        "mistral_tekken_v3": 22,
+        "mistral_sp_v1": 39
+      },
+      "english": {
+        "o200k_base": 10,
+        "cl100k_base": 10,
+        "r50k_base": 10,
+        "mistral_tekken_v3": 10,
+        "mistral_sp_v1": 10
+      }
+    },
+    {
+      "id": "sw-028",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 25,
+        "cl100k_base": 30,
+        "r50k_base": 35,
+        "mistral_tekken_v3": 26,
+        "mistral_sp_v1": 33
+      },
+      "english": {
+        "o200k_base": 16,
+        "cl100k_base": 16,
+        "r50k_base": 17,
+        "mistral_tekken_v3": 16,
+        "mistral_sp_v1": 17
+      }
+    },
+    {
+      "id": "sw-029",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 19,
+        "cl100k_base": 25,
+        "r50k_base": 36,
+        "mistral_tekken_v3": 24,
+        "mistral_sp_v1": 35
+      },
+      "english": {
+        "o200k_base": 17,
+        "cl100k_base": 17,
+        "r50k_base": 17,
+        "mistral_tekken_v3": 17,
+        "mistral_sp_v1": 18
+      }
+    },
+    {
+      "id": "sw-030",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 17,
+        "cl100k_base": 22,
+        "r50k_base": 33,
+        "mistral_tekken_v3": 19,
+        "mistral_sp_v1": 34
+      },
+      "english": {
+        "o200k_base": 13,
+        "cl100k_base": 13,
+        "r50k_base": 13,
+        "mistral_tekken_v3": 13,
+        "mistral_sp_v1": 13
+      }
+    },
+    {
+      "id": "sw-031",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 18,
+        "cl100k_base": 27,
+        "r50k_base": 36,
+        "mistral_tekken_v3": 21,
+        "mistral_sp_v1": 37
+      },
+      "english": {
+        "o200k_base": 11,
+        "cl100k_base": 11,
+        "r50k_base": 11,
+        "mistral_tekken_v3": 11,
+        "mistral_sp_v1": 12
+      }
+    },
+    {
+      "id": "sw-032",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 20,
+        "cl100k_base": 26,
+        "r50k_base": 39,
+        "mistral_tekken_v3": 22,
+        "mistral_sp_v1": 39
+      },
+      "english": {
+        "o200k_base": 13,
+        "cl100k_base": 13,
+        "r50k_base": 13,
+        "mistral_tekken_v3": 13,
+        "mistral_sp_v1": 13
+      }
+    },
+    {
+      "id": "sw-033",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 19,
+        "cl100k_base": 24,
+        "r50k_base": 34,
+        "mistral_tekken_v3": 20,
+        "mistral_sp_v1": 33
+      },
+      "english": {
+        "o200k_base": 14,
+        "cl100k_base": 14,
+        "r50k_base": 14,
+        "mistral_tekken_v3": 14,
+        "mistral_sp_v1": 14
+      }
+    },
+    {
+      "id": "sw-034",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 20,
+        "cl100k_base": 27,
+        "r50k_base": 33,
+        "mistral_tekken_v3": 20,
+        "mistral_sp_v1": 33
+      },
+      "english": {
+        "o200k_base": 13,
+        "cl100k_base": 13,
+        "r50k_base": 14,
+        "mistral_tekken_v3": 14,
+        "mistral_sp_v1": 16
+      }
+    },
+    {
+      "id": "sw-035",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 20,
+        "cl100k_base": 26,
+        "r50k_base": 30,
+        "mistral_tekken_v3": 22,
+        "mistral_sp_v1": 29
+      },
+      "english": {
+        "o200k_base": 16,
+        "cl100k_base": 16,
+        "r50k_base": 16,
+        "mistral_tekken_v3": 16,
+        "mistral_sp_v1": 17
+      }
+    },
+    {
+      "id": "sw-036",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 21,
+        "cl100k_base": 29,
+        "r50k_base": 36,
+        "mistral_tekken_v3": 23,
+        "mistral_sp_v1": 35
+      },
+      "english": {
+        "o200k_base": 15,
+        "cl100k_base": 15,
+        "r50k_base": 15,
+        "mistral_tekken_v3": 15,
+        "mistral_sp_v1": 15
+      }
+    },
+    {
+      "id": "sw-037",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 19,
+        "cl100k_base": 29,
+        "r50k_base": 39,
+        "mistral_tekken_v3": 24,
+        "mistral_sp_v1": 37
+      },
+      "english": {
+        "o200k_base": 13,
+        "cl100k_base": 13,
+        "r50k_base": 13,
+        "mistral_tekken_v3": 13,
+        "mistral_sp_v1": 13
+      }
+    },
+    {
+      "id": "sw-038",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 19,
+        "cl100k_base": 25,
+        "r50k_base": 35,
+        "mistral_tekken_v3": 20,
+        "mistral_sp_v1": 35
+      },
+      "english": {
+        "o200k_base": 9,
+        "cl100k_base": 9,
+        "r50k_base": 9,
+        "mistral_tekken_v3": 9,
+        "mistral_sp_v1": 9
+      }
+    },
+    {
+      "id": "sw-039",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 19,
+        "cl100k_base": 26,
+        "r50k_base": 34,
+        "mistral_tekken_v3": 25,
+        "mistral_sp_v1": 33
+      },
+      "english": {
+        "o200k_base": 13,
+        "cl100k_base": 13,
+        "r50k_base": 13,
+        "mistral_tekken_v3": 13,
+        "mistral_sp_v1": 14
+      }
+    },
+    {
+      "id": "sw-040",
+      "category": "software",
+      "turkish": {
+        "o200k_base": 23,
+        "cl100k_base": 29,
+        "r50k_base": 41,
+        "mistral_tekken_v3": 28,
+        "mistral_sp_v1": 41
+      },
+      "english": {
+        "o200k_base": 14,
+        "cl100k_base": 14,
+        "r50k_base": 14,
+        "mistral_tekken_v3": 15,
+        "mistral_sp_v1": 15
+      }
+    },
+    {
+      "id": "ai-001",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 21,
+        "cl100k_base": 27,
+        "r50k_base": 35,
+        "mistral_tekken_v3": 24,
+        "mistral_sp_v1": 33
+      },
+      "english": {
+        "o200k_base": 13,
+        "cl100k_base": 13,
+        "r50k_base": 13,
+        "mistral_tekken_v3": 13,
+        "mistral_sp_v1": 13
+      }
+    },
+    {
+      "id": "ai-002",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 23,
+        "cl100k_base": 29,
+        "r50k_base": 36,
+        "mistral_tekken_v3": 25,
+        "mistral_sp_v1": 34
+      },
+      "english": {
+        "o200k_base": 18,
+        "cl100k_base": 18,
+        "r50k_base": 18,
+        "mistral_tekken_v3": 18,
+        "mistral_sp_v1": 19
+      }
+    },
+    {
+      "id": "ai-003",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 23,
+        "cl100k_base": 34,
+        "r50k_base": 46,
+        "mistral_tekken_v3": 27,
+        "mistral_sp_v1": 43
+      },
+      "english": {
+        "o200k_base": 18,
+        "cl100k_base": 18,
+        "r50k_base": 19,
+        "mistral_tekken_v3": 18,
+        "mistral_sp_v1": 20
+      }
+    },
+    {
+      "id": "ai-004",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 21,
+        "cl100k_base": 28,
+        "r50k_base": 34,
+        "mistral_tekken_v3": 22,
+        "mistral_sp_v1": 35
+      },
+      "english": {
+        "o200k_base": 15,
+        "cl100k_base": 15,
+        "r50k_base": 15,
+        "mistral_tekken_v3": 15,
+        "mistral_sp_v1": 15
+      }
+    },
+    {
+      "id": "ai-005",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 25,
+        "cl100k_base": 35,
+        "r50k_base": 41,
+        "mistral_tekken_v3": 27,
+        "mistral_sp_v1": 41
+      },
+      "english": {
+        "o200k_base": 19,
+        "cl100k_base": 20,
+        "r50k_base": 21,
+        "mistral_tekken_v3": 20,
+        "mistral_sp_v1": 21
+      }
+    },
+    {
+      "id": "ai-006",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 23,
+        "cl100k_base": 28,
+        "r50k_base": 37,
+        "mistral_tekken_v3": 23,
+        "mistral_sp_v1": 37
+      },
+      "english": {
+        "o200k_base": 12,
+        "cl100k_base": 13,
+        "r50k_base": 14,
+        "mistral_tekken_v3": 13,
+        "mistral_sp_v1": 15
+      }
+    },
+    {
+      "id": "ai-007",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 22,
+        "cl100k_base": 28,
+        "r50k_base": 40,
+        "mistral_tekken_v3": 23,
+        "mistral_sp_v1": 41
+      },
+      "english": {
+        "o200k_base": 14,
+        "cl100k_base": 14,
+        "r50k_base": 14,
+        "mistral_tekken_v3": 14,
+        "mistral_sp_v1": 14
+      }
+    },
+    {
+      "id": "ai-008",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 18,
+        "cl100k_base": 26,
+        "r50k_base": 39,
+        "mistral_tekken_v3": 20,
+        "mistral_sp_v1": 39
+      },
+      "english": {
+        "o200k_base": 10,
+        "cl100k_base": 10,
+        "r50k_base": 10,
+        "mistral_tekken_v3": 10,
+        "mistral_sp_v1": 10
+      }
+    },
+    {
+      "id": "ai-009",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 22,
+        "cl100k_base": 32,
+        "r50k_base": 41,
+        "mistral_tekken_v3": 24,
+        "mistral_sp_v1": 38
+      },
+      "english": {
+        "o200k_base": 15,
+        "cl100k_base": 15,
+        "r50k_base": 15,
+        "mistral_tekken_v3": 15,
+        "mistral_sp_v1": 15
+      }
+    },
+    {
+      "id": "ai-010",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 21,
+        "cl100k_base": 26,
+        "r50k_base": 33,
+        "mistral_tekken_v3": 21,
+        "mistral_sp_v1": 31
+      },
+      "english": {
+        "o200k_base": 16,
+        "cl100k_base": 16,
+        "r50k_base": 16,
+        "mistral_tekken_v3": 16,
+        "mistral_sp_v1": 16
+      }
+    },
+    {
+      "id": "ai-011",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 19,
+        "cl100k_base": 26,
+        "r50k_base": 33,
+        "mistral_tekken_v3": 19,
+        "mistral_sp_v1": 33
+      },
+      "english": {
+        "o200k_base": 12,
+        "cl100k_base": 12,
+        "r50k_base": 12,
+        "mistral_tekken_v3": 12,
+        "mistral_sp_v1": 12
+      }
+    },
+    {
+      "id": "ai-012",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 19,
+        "cl100k_base": 32,
+        "r50k_base": 35,
+        "mistral_tekken_v3": 23,
+        "mistral_sp_v1": 33
+      },
+      "english": {
+        "o200k_base": 12,
+        "cl100k_base": 12,
+        "r50k_base": 12,
+        "mistral_tekken_v3": 12,
+        "mistral_sp_v1": 13
+      }
+    },
+    {
+      "id": "ai-013",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 24,
+        "cl100k_base": 37,
+        "r50k_base": 48,
+        "mistral_tekken_v3": 24,
+        "mistral_sp_v1": 48
+      },
+      "english": {
+        "o200k_base": 14,
+        "cl100k_base": 14,
+        "r50k_base": 14,
+        "mistral_tekken_v3": 15,
+        "mistral_sp_v1": 15
+      }
+    },
+    {
+      "id": "ai-014",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 24,
+        "cl100k_base": 32,
+        "r50k_base": 45,
+        "mistral_tekken_v3": 27,
+        "mistral_sp_v1": 42
+      },
+      "english": {
+        "o200k_base": 12,
+        "cl100k_base": 12,
+        "r50k_base": 12,
+        "mistral_tekken_v3": 12,
+        "mistral_sp_v1": 12
+      }
+    },
+    {
+      "id": "ai-015",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 18,
+        "cl100k_base": 27,
+        "r50k_base": 36,
+        "mistral_tekken_v3": 21,
+        "mistral_sp_v1": 34
+      },
+      "english": {
+        "o200k_base": 12,
+        "cl100k_base": 12,
+        "r50k_base": 13,
+        "mistral_tekken_v3": 12,
+        "mistral_sp_v1": 14
+      }
+    },
+    {
+      "id": "ai-016",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 27,
+        "cl100k_base": 40,
+        "r50k_base": 49,
+        "mistral_tekken_v3": 33,
+        "mistral_sp_v1": 48
+      },
+      "english": {
+        "o200k_base": 13,
+        "cl100k_base": 13,
+        "r50k_base": 14,
+        "mistral_tekken_v3": 13,
+        "mistral_sp_v1": 16
+      }
+    },
+    {
+      "id": "ai-017",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 23,
+        "cl100k_base": 31,
+        "r50k_base": 39,
+        "mistral_tekken_v3": 24,
+        "mistral_sp_v1": 39
+      },
+      "english": {
+        "o200k_base": 12,
+        "cl100k_base": 12,
+        "r50k_base": 15,
+        "mistral_tekken_v3": 12,
+        "mistral_sp_v1": 15
+      }
+    },
+    {
+      "id": "ai-018",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 20,
+        "cl100k_base": 30,
+        "r50k_base": 40,
+        "mistral_tekken_v3": 21,
+        "mistral_sp_v1": 38
+      },
+      "english": {
+        "o200k_base": 19,
+        "cl100k_base": 19,
+        "r50k_base": 19,
+        "mistral_tekken_v3": 19,
+        "mistral_sp_v1": 19
+      }
+    },
+    {
+      "id": "ai-019",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 20,
+        "cl100k_base": 28,
+        "r50k_base": 33,
+        "mistral_tekken_v3": 22,
+        "mistral_sp_v1": 32
+      },
+      "english": {
+        "o200k_base": 17,
+        "cl100k_base": 17,
+        "r50k_base": 17,
+        "mistral_tekken_v3": 17,
+        "mistral_sp_v1": 17
+      }
+    },
+    {
+      "id": "ai-020",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 22,
+        "cl100k_base": 32,
+        "r50k_base": 39,
+        "mistral_tekken_v3": 26,
+        "mistral_sp_v1": 39
+      },
+      "english": {
+        "o200k_base": 12,
+        "cl100k_base": 12,
+        "r50k_base": 12,
+        "mistral_tekken_v3": 12,
+        "mistral_sp_v1": 12
+      }
+    },
+    {
+      "id": "ai-021",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 22,
+        "cl100k_base": 28,
+        "r50k_base": 38,
+        "mistral_tekken_v3": 25,
+        "mistral_sp_v1": 35
+      },
+      "english": {
+        "o200k_base": 16,
+        "cl100k_base": 16,
+        "r50k_base": 16,
+        "mistral_tekken_v3": 16,
+        "mistral_sp_v1": 16
+      }
+    },
+    {
+      "id": "ai-022",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 17,
+        "cl100k_base": 23,
+        "r50k_base": 34,
+        "mistral_tekken_v3": 18,
+        "mistral_sp_v1": 32
+      },
+      "english": {
+        "o200k_base": 16,
+        "cl100k_base": 16,
+        "r50k_base": 16,
+        "mistral_tekken_v3": 16,
+        "mistral_sp_v1": 16
+      }
+    },
+    {
+      "id": "ai-023",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 18,
+        "cl100k_base": 27,
+        "r50k_base": 40,
+        "mistral_tekken_v3": 21,
+        "mistral_sp_v1": 40
+      },
+      "english": {
+        "o200k_base": 14,
+        "cl100k_base": 14,
+        "r50k_base": 14,
+        "mistral_tekken_v3": 14,
+        "mistral_sp_v1": 14
+      }
+    },
+    {
+      "id": "ai-024",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 20,
+        "cl100k_base": 28,
+        "r50k_base": 40,
+        "mistral_tekken_v3": 21,
+        "mistral_sp_v1": 38
+      },
+      "english": {
+        "o200k_base": 11,
+        "cl100k_base": 11,
+        "r50k_base": 11,
+        "mistral_tekken_v3": 11,
+        "mistral_sp_v1": 12
+      }
+    },
+    {
+      "id": "ai-025",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 24,
+        "cl100k_base": 33,
+        "r50k_base": 38,
+        "mistral_tekken_v3": 26,
+        "mistral_sp_v1": 39
+      },
+      "english": {
+        "o200k_base": 12,
+        "cl100k_base": 12,
+        "r50k_base": 12,
+        "mistral_tekken_v3": 12,
+        "mistral_sp_v1": 13
+      }
+    },
+    {
+      "id": "ai-026",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 27,
+        "cl100k_base": 41,
+        "r50k_base": 52,
+        "mistral_tekken_v3": 27,
+        "mistral_sp_v1": 51
+      },
+      "english": {
+        "o200k_base": 13,
+        "cl100k_base": 13,
+        "r50k_base": 13,
+        "mistral_tekken_v3": 13,
+        "mistral_sp_v1": 14
+      }
+    },
+    {
+      "id": "ai-027",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 15,
+        "cl100k_base": 21,
+        "r50k_base": 32,
+        "mistral_tekken_v3": 19,
+        "mistral_sp_v1": 31
+      },
+      "english": {
+        "o200k_base": 14,
+        "cl100k_base": 14,
+        "r50k_base": 14,
+        "mistral_tekken_v3": 14,
+        "mistral_sp_v1": 15
+      }
+    },
+    {
+      "id": "ai-028",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 18,
+        "cl100k_base": 24,
+        "r50k_base": 34,
+        "mistral_tekken_v3": 20,
+        "mistral_sp_v1": 30
+      },
+      "english": {
+        "o200k_base": 15,
+        "cl100k_base": 15,
+        "r50k_base": 15,
+        "mistral_tekken_v3": 15,
+        "mistral_sp_v1": 15
+      }
+    },
+    {
+      "id": "ai-029",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 21,
+        "cl100k_base": 30,
+        "r50k_base": 38,
+        "mistral_tekken_v3": 24,
+        "mistral_sp_v1": 37
+      },
+      "english": {
+        "o200k_base": 17,
+        "cl100k_base": 17,
+        "r50k_base": 17,
+        "mistral_tekken_v3": 17,
+        "mistral_sp_v1": 20
+      }
+    },
+    {
+      "id": "ai-030",
+      "category": "ai",
+      "turkish": {
+        "o200k_base": 16,
+        "cl100k_base": 27,
+        "r50k_base": 44,
+        "mistral_tekken_v3": 23,
+        "mistral_sp_v1": 44
+      },
+      "english": {
+        "o200k_base": 14,
+        "cl100k_base": 14,
+        "r50k_base": 14,
+        "mistral_tekken_v3": 14,
+        "mistral_sp_v1": 14
+      }
+    },
+    {
+      "id": "ev-001",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 17,
+        "cl100k_base": 28,
+        "r50k_base": 31,
+        "mistral_tekken_v3": 20,
+        "mistral_sp_v1": 31
+      },
+      "english": {
+        "o200k_base": 15,
+        "cl100k_base": 15,
+        "r50k_base": 15,
+        "mistral_tekken_v3": 15,
+        "mistral_sp_v1": 15
+      }
+    },
+    {
+      "id": "ev-002",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 13,
+        "cl100k_base": 18,
+        "r50k_base": 19,
+        "mistral_tekken_v3": 16,
+        "mistral_sp_v1": 18
+      },
+      "english": {
+        "o200k_base": 15,
+        "cl100k_base": 15,
+        "r50k_base": 15,
+        "mistral_tekken_v3": 15,
+        "mistral_sp_v1": 15
+      }
+    },
+    {
+      "id": "ev-003",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 16,
+        "cl100k_base": 21,
+        "r50k_base": 25,
+        "mistral_tekken_v3": 19,
+        "mistral_sp_v1": 25
+      },
+      "english": {
+        "o200k_base": 18,
+        "cl100k_base": 18,
+        "r50k_base": 18,
+        "mistral_tekken_v3": 18,
+        "mistral_sp_v1": 19
+      }
+    },
+    {
+      "id": "ev-004",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 22,
+        "cl100k_base": 30,
+        "r50k_base": 35,
+        "mistral_tekken_v3": 23,
+        "mistral_sp_v1": 33
+      },
+      "english": {
+        "o200k_base": 16,
+        "cl100k_base": 16,
+        "r50k_base": 16,
+        "mistral_tekken_v3": 16,
+        "mistral_sp_v1": 16
+      }
+    },
+    {
+      "id": "ev-005",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 17,
+        "cl100k_base": 22,
+        "r50k_base": 25,
+        "mistral_tekken_v3": 21,
+        "mistral_sp_v1": 27
+      },
+      "english": {
+        "o200k_base": 14,
+        "cl100k_base": 14,
+        "r50k_base": 14,
+        "mistral_tekken_v3": 14,
+        "mistral_sp_v1": 14
+      }
+    },
+    {
+      "id": "ev-006",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 18,
+        "cl100k_base": 24,
+        "r50k_base": 37,
+        "mistral_tekken_v3": 21,
+        "mistral_sp_v1": 37
+      },
+      "english": {
+        "o200k_base": 16,
+        "cl100k_base": 16,
+        "r50k_base": 16,
+        "mistral_tekken_v3": 16,
+        "mistral_sp_v1": 16
+      }
+    },
+    {
+      "id": "ev-007",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 15,
+        "cl100k_base": 20,
+        "r50k_base": 24,
+        "mistral_tekken_v3": 17,
+        "mistral_sp_v1": 22
+      },
+      "english": {
+        "o200k_base": 11,
+        "cl100k_base": 11,
+        "r50k_base": 11,
+        "mistral_tekken_v3": 11,
+        "mistral_sp_v1": 12
+      }
+    },
+    {
+      "id": "ev-008",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 22,
+        "cl100k_base": 24,
+        "r50k_base": 35,
+        "mistral_tekken_v3": 22,
+        "mistral_sp_v1": 35
+      },
+      "english": {
+        "o200k_base": 14,
+        "cl100k_base": 14,
+        "r50k_base": 14,
+        "mistral_tekken_v3": 14,
+        "mistral_sp_v1": 16
+      }
+    },
+    {
+      "id": "ev-009",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 17,
+        "cl100k_base": 22,
+        "r50k_base": 25,
+        "mistral_tekken_v3": 20,
+        "mistral_sp_v1": 24
+      },
+      "english": {
+        "o200k_base": 16,
+        "cl100k_base": 17,
+        "r50k_base": 17,
+        "mistral_tekken_v3": 17,
+        "mistral_sp_v1": 17
+      }
+    },
+    {
+      "id": "ev-010",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 17,
+        "cl100k_base": 19,
+        "r50k_base": 21,
+        "mistral_tekken_v3": 17,
+        "mistral_sp_v1": 20
+      },
+      "english": {
+        "o200k_base": 10,
+        "cl100k_base": 10,
+        "r50k_base": 10,
+        "mistral_tekken_v3": 10,
+        "mistral_sp_v1": 11
+      }
+    },
+    {
+      "id": "ev-011",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 17,
+        "cl100k_base": 24,
+        "r50k_base": 29,
+        "mistral_tekken_v3": 20,
+        "mistral_sp_v1": 28
+      },
+      "english": {
+        "o200k_base": 16,
+        "cl100k_base": 16,
+        "r50k_base": 16,
+        "mistral_tekken_v3": 16,
+        "mistral_sp_v1": 16
+      }
+    },
+    {
+      "id": "ev-012",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 19,
+        "cl100k_base": 24,
+        "r50k_base": 29,
+        "mistral_tekken_v3": 21,
+        "mistral_sp_v1": 28
+      },
+      "english": {
+        "o200k_base": 18,
+        "cl100k_base": 18,
+        "r50k_base": 18,
+        "mistral_tekken_v3": 18,
+        "mistral_sp_v1": 18
+      }
+    },
+    {
+      "id": "ev-013",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 20,
+        "cl100k_base": 27,
+        "r50k_base": 36,
+        "mistral_tekken_v3": 20,
+        "mistral_sp_v1": 38
+      },
+      "english": {
+        "o200k_base": 15,
+        "cl100k_base": 15,
+        "r50k_base": 16,
+        "mistral_tekken_v3": 16,
+        "mistral_sp_v1": 16
+      }
+    },
+    {
+      "id": "ev-014",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 15,
+        "cl100k_base": 18,
+        "r50k_base": 24,
+        "mistral_tekken_v3": 16,
+        "mistral_sp_v1": 22
+      },
+      "english": {
+        "o200k_base": 10,
+        "cl100k_base": 10,
+        "r50k_base": 10,
+        "mistral_tekken_v3": 11,
+        "mistral_sp_v1": 13
+      }
+    },
+    {
+      "id": "ev-015",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 22,
+        "cl100k_base": 27,
+        "r50k_base": 35,
+        "mistral_tekken_v3": 25,
+        "mistral_sp_v1": 35
+      },
+      "english": {
+        "o200k_base": 13,
+        "cl100k_base": 14,
+        "r50k_base": 15,
+        "mistral_tekken_v3": 14,
+        "mistral_sp_v1": 14
+      }
+    },
+    {
+      "id": "ev-016",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 19,
+        "cl100k_base": 24,
+        "r50k_base": 29,
+        "mistral_tekken_v3": 22,
+        "mistral_sp_v1": 29
+      },
+      "english": {
+        "o200k_base": 15,
+        "cl100k_base": 15,
+        "r50k_base": 15,
+        "mistral_tekken_v3": 15,
+        "mistral_sp_v1": 17
+      }
+    },
+    {
+      "id": "ev-017",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 14,
+        "cl100k_base": 22,
+        "r50k_base": 30,
+        "mistral_tekken_v3": 17,
+        "mistral_sp_v1": 29
+      },
+      "english": {
+        "o200k_base": 11,
+        "cl100k_base": 11,
+        "r50k_base": 11,
+        "mistral_tekken_v3": 11,
+        "mistral_sp_v1": 11
+      }
+    },
+    {
+      "id": "ev-018",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 19,
+        "cl100k_base": 22,
+        "r50k_base": 31,
+        "mistral_tekken_v3": 20,
+        "mistral_sp_v1": 30
+      },
+      "english": {
+        "o200k_base": 14,
+        "cl100k_base": 14,
+        "r50k_base": 14,
+        "mistral_tekken_v3": 14,
+        "mistral_sp_v1": 14
+      }
+    },
+    {
+      "id": "ev-019",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 17,
+        "cl100k_base": 21,
+        "r50k_base": 28,
+        "mistral_tekken_v3": 16,
+        "mistral_sp_v1": 25
+      },
+      "english": {
+        "o200k_base": 12,
+        "cl100k_base": 12,
+        "r50k_base": 12,
+        "mistral_tekken_v3": 13,
+        "mistral_sp_v1": 13
+      }
+    },
+    {
+      "id": "ev-020",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 16,
+        "cl100k_base": 22,
+        "r50k_base": 23,
+        "mistral_tekken_v3": 19,
+        "mistral_sp_v1": 24
+      },
+      "english": {
+        "o200k_base": 14,
+        "cl100k_base": 14,
+        "r50k_base": 14,
+        "mistral_tekken_v3": 14,
+        "mistral_sp_v1": 14
+      }
+    },
+    {
+      "id": "ev-021",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 18,
+        "cl100k_base": 24,
+        "r50k_base": 31,
+        "mistral_tekken_v3": 23,
+        "mistral_sp_v1": 30
+      },
+      "english": {
+        "o200k_base": 15,
+        "cl100k_base": 15,
+        "r50k_base": 15,
+        "mistral_tekken_v3": 16,
+        "mistral_sp_v1": 16
+      }
+    },
+    {
+      "id": "ev-022",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 12,
+        "cl100k_base": 22,
+        "r50k_base": 28,
+        "mistral_tekken_v3": 17,
+        "mistral_sp_v1": 27
+      },
+      "english": {
+        "o200k_base": 12,
+        "cl100k_base": 12,
+        "r50k_base": 12,
+        "mistral_tekken_v3": 12,
+        "mistral_sp_v1": 12
+      }
+    },
+    {
+      "id": "ev-023",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 16,
+        "cl100k_base": 23,
+        "r50k_base": 30,
+        "mistral_tekken_v3": 22,
+        "mistral_sp_v1": 32
+      },
+      "english": {
+        "o200k_base": 13,
+        "cl100k_base": 13,
+        "r50k_base": 13,
+        "mistral_tekken_v3": 14,
+        "mistral_sp_v1": 15
+      }
+    },
+    {
+      "id": "ev-024",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 14,
+        "cl100k_base": 18,
+        "r50k_base": 22,
+        "mistral_tekken_v3": 14,
+        "mistral_sp_v1": 20
+      },
+      "english": {
+        "o200k_base": 12,
+        "cl100k_base": 12,
+        "r50k_base": 12,
+        "mistral_tekken_v3": 12,
+        "mistral_sp_v1": 12
+      }
+    },
+    {
+      "id": "ev-025",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 18,
+        "cl100k_base": 27,
+        "r50k_base": 35,
+        "mistral_tekken_v3": 22,
+        "mistral_sp_v1": 36
+      },
+      "english": {
+        "o200k_base": 17,
+        "cl100k_base": 17,
+        "r50k_base": 17,
+        "mistral_tekken_v3": 17,
+        "mistral_sp_v1": 17
+      }
+    },
+    {
+      "id": "ev-026",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 18,
+        "cl100k_base": 23,
+        "r50k_base": 26,
+        "mistral_tekken_v3": 20,
+        "mistral_sp_v1": 25
+      },
+      "english": {
+        "o200k_base": 15,
+        "cl100k_base": 15,
+        "r50k_base": 15,
+        "mistral_tekken_v3": 15,
+        "mistral_sp_v1": 17
+      }
+    },
+    {
+      "id": "ev-027",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 17,
+        "cl100k_base": 23,
+        "r50k_base": 29,
+        "mistral_tekken_v3": 21,
+        "mistral_sp_v1": 27
+      },
+      "english": {
+        "o200k_base": 13,
+        "cl100k_base": 13,
+        "r50k_base": 13,
+        "mistral_tekken_v3": 13,
+        "mistral_sp_v1": 14
+      }
+    },
+    {
+      "id": "ev-028",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 15,
+        "cl100k_base": 22,
+        "r50k_base": 26,
+        "mistral_tekken_v3": 17,
+        "mistral_sp_v1": 25
+      },
+      "english": {
+        "o200k_base": 14,
+        "cl100k_base": 14,
+        "r50k_base": 14,
+        "mistral_tekken_v3": 14,
+        "mistral_sp_v1": 14
+      }
+    },
+    {
+      "id": "ev-029",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 14,
+        "cl100k_base": 17,
+        "r50k_base": 19,
+        "mistral_tekken_v3": 13,
+        "mistral_sp_v1": 19
+      },
+      "english": {
+        "o200k_base": 11,
+        "cl100k_base": 11,
+        "r50k_base": 11,
+        "mistral_tekken_v3": 12,
+        "mistral_sp_v1": 12
+      }
+    },
+    {
+      "id": "ev-030",
+      "category": "everyday",
+      "turkish": {
+        "o200k_base": 15,
+        "cl100k_base": 21,
+        "r50k_base": 26,
+        "mistral_tekken_v3": 16,
+        "mistral_sp_v1": 25
+      },
+      "english": {
+        "o200k_base": 14,
+        "cl100k_base": 14,
+        "r50k_base": 14,
+        "mistral_tekken_v3": 14,
+        "mistral_sp_v1": 15
+      }
+    }
+  ],
+  "diet": [
+    {
+      "sampleId": "summary",
+      "technique": "concise-tr",
+      "tokenizerId": "o200k_base",
+      "before": 121,
+      "after": 60,
+      "savingPercent": 50.413223140495866
+    },
+    {
+      "sampleId": "summary",
+      "technique": "en-instructions",
+      "tokenizerId": "o200k_base",
+      "before": 121,
+      "after": 55,
+      "savingPercent": 54.54545454545455
+    },
+    {
+      "sampleId": "summary",
+      "technique": "auto-filler",
+      "tokenizerId": "o200k_base",
+      "before": 121,
+      "after": 92,
+      "savingPercent": 23.96694214876033
+    },
+    {
+      "sampleId": "code-review",
+      "technique": "concise-tr",
+      "tokenizerId": "o200k_base",
+      "before": 117,
+      "after": 62,
+      "savingPercent": 47.00854700854701
+    },
+    {
+      "sampleId": "code-review",
+      "technique": "en-instructions",
+      "tokenizerId": "o200k_base",
+      "before": 117,
+      "after": 51,
+      "savingPercent": 56.41025641025641
+    },
+    {
+      "sampleId": "code-review",
+      "technique": "auto-filler",
+      "tokenizerId": "o200k_base",
+      "before": 117,
+      "after": 108,
+      "savingPercent": 7.6923076923076925
+    },
+    {
+      "sampleId": "classification",
+      "technique": "concise-tr",
+      "tokenizerId": "o200k_base",
+      "before": 94,
+      "after": 53,
+      "savingPercent": 43.61702127659574
+    },
+    {
+      "sampleId": "classification",
+      "technique": "en-instructions",
+      "tokenizerId": "o200k_base",
+      "before": 94,
+      "after": 52,
+      "savingPercent": 44.680851063829785
+    },
+    {
+      "sampleId": "classification",
+      "technique": "auto-filler",
+      "tokenizerId": "o200k_base",
+      "before": 94,
+      "after": 88,
+      "savingPercent": 6.382978723404255
+    },
+    {
+      "sampleId": "terminology",
+      "technique": "consistent-terms",
+      "tokenizerId": "o200k_base",
+      "before": 75,
+      "after": 70,
+      "savingPercent": 6.666666666666667
+    },
+    {
+      "sampleId": "terminology",
+      "technique": "concise-tr",
+      "tokenizerId": "o200k_base",
+      "before": 75,
+      "after": 30,
+      "savingPercent": 60
+    },
+    {
+      "sampleId": "terminology",
+      "technique": "auto-filler",
+      "tokenizerId": "o200k_base",
+      "before": 75,
+      "after": 74,
+      "savingPercent": 1.3333333333333333
+    },
+    {
+      "sampleId": "json-extract",
+      "technique": "concise-tr",
+      "tokenizerId": "o200k_base",
+      "before": 131,
+      "after": 78,
+      "savingPercent": 40.458015267175576
+    },
+    {
+      "sampleId": "json-extract",
+      "technique": "en-instructions",
+      "tokenizerId": "o200k_base",
+      "before": 131,
+      "after": 72,
+      "savingPercent": 45.038167938931295
+    },
+    {
+      "sampleId": "json-extract",
+      "technique": "auto-filler",
+      "tokenizerId": "o200k_base",
+      "before": 131,
+      "after": 129,
+      "savingPercent": 1.5267175572519085
+    },
+    {
+      "sampleId": "system-prompt",
+      "technique": "concise-tr",
+      "tokenizerId": "o200k_base",
+      "before": 131,
+      "after": 52,
+      "savingPercent": 60.30534351145038
+    },
+    {
+      "sampleId": "system-prompt",
+      "technique": "en-instructions",
+      "tokenizerId": "o200k_base",
+      "before": 131,
+      "after": 49,
+      "savingPercent": 62.595419847328245
+    },
+    {
+      "sampleId": "system-prompt",
+      "technique": "auto-filler",
+      "tokenizerId": "o200k_base",
+      "before": 131,
+      "after": 124,
+      "savingPercent": 5.343511450381679
+    },
+    {
+      "sampleId": "summary",
+      "technique": "concise-tr",
+      "tokenizerId": "cl100k_base",
+      "before": 181,
+      "after": 84,
+      "savingPercent": 53.591160220994475
+    },
+    {
+      "sampleId": "summary",
+      "technique": "en-instructions",
+      "tokenizerId": "cl100k_base",
+      "before": 181,
+      "after": 71,
+      "savingPercent": 60.773480662983424
+    },
+    {
+      "sampleId": "summary",
+      "technique": "auto-filler",
+      "tokenizerId": "cl100k_base",
+      "before": 181,
+      "after": 135,
+      "savingPercent": 25.414364640883978
+    },
+    {
+      "sampleId": "code-review",
+      "technique": "concise-tr",
+      "tokenizerId": "cl100k_base",
+      "before": 158,
+      "after": 73,
+      "savingPercent": 53.79746835443038
+    },
+    {
+      "sampleId": "code-review",
+      "technique": "en-instructions",
+      "tokenizerId": "cl100k_base",
+      "before": 158,
+      "after": 51,
+      "savingPercent": 67.72151898734177
+    },
+    {
+      "sampleId": "code-review",
+      "technique": "auto-filler",
+      "tokenizerId": "cl100k_base",
+      "before": 158,
+      "after": 147,
+      "savingPercent": 6.962025316455696
+    },
+    {
+      "sampleId": "classification",
+      "technique": "concise-tr",
+      "tokenizerId": "cl100k_base",
+      "before": 132,
+      "after": 70,
+      "savingPercent": 46.96969696969697
+    },
+    {
+      "sampleId": "classification",
+      "technique": "en-instructions",
+      "tokenizerId": "cl100k_base",
+      "before": 132,
+      "after": 64,
+      "savingPercent": 51.515151515151516
+    },
+    {
+      "sampleId": "classification",
+      "technique": "auto-filler",
+      "tokenizerId": "cl100k_base",
+      "before": 132,
+      "after": 120,
+      "savingPercent": 9.090909090909092
+    },
+    {
+      "sampleId": "terminology",
+      "technique": "consistent-terms",
+      "tokenizerId": "cl100k_base",
+      "before": 102,
+      "after": 95,
+      "savingPercent": 6.862745098039215
+    },
+    {
+      "sampleId": "terminology",
+      "technique": "concise-tr",
+      "tokenizerId": "cl100k_base",
+      "before": 102,
+      "after": 35,
+      "savingPercent": 65.68627450980392
+    },
+    {
+      "sampleId": "terminology",
+      "technique": "auto-filler",
+      "tokenizerId": "cl100k_base",
+      "before": 102,
+      "after": 99,
+      "savingPercent": 2.9411764705882355
+    },
+    {
+      "sampleId": "json-extract",
+      "technique": "concise-tr",
+      "tokenizerId": "cl100k_base",
+      "before": 187,
+      "after": 92,
+      "savingPercent": 50.80213903743316
+    },
+    {
+      "sampleId": "json-extract",
+      "technique": "en-instructions",
+      "tokenizerId": "cl100k_base",
+      "before": 187,
+      "after": 80,
+      "savingPercent": 57.219251336898395
+    },
+    {
+      "sampleId": "json-extract",
+      "technique": "auto-filler",
+      "tokenizerId": "cl100k_base",
+      "before": 187,
+      "after": 183,
+      "savingPercent": 2.1390374331550803
+    },
+    {
+      "sampleId": "system-prompt",
+      "technique": "concise-tr",
+      "tokenizerId": "cl100k_base",
+      "before": 178,
+      "after": 68,
+      "savingPercent": 61.79775280898876
+    },
+    {
+      "sampleId": "system-prompt",
+      "technique": "en-instructions",
+      "tokenizerId": "cl100k_base",
+      "before": 178,
+      "after": 49,
+      "savingPercent": 72.47191011235955
+    },
+    {
+      "sampleId": "system-prompt",
+      "technique": "auto-filler",
+      "tokenizerId": "cl100k_base",
+      "before": 178,
+      "after": 165,
+      "savingPercent": 7.303370786516854
+    },
+    {
+      "sampleId": "summary",
+      "technique": "concise-tr",
+      "tokenizerId": "r50k_base",
+      "before": 235,
+      "after": 110,
+      "savingPercent": 53.191489361702125
+    },
+    {
+      "sampleId": "summary",
+      "technique": "en-instructions",
+      "tokenizerId": "r50k_base",
+      "before": 235,
+      "after": 86,
+      "savingPercent": 63.40425531914894
+    },
+    {
+      "sampleId": "summary",
+      "technique": "auto-filler",
+      "tokenizerId": "r50k_base",
+      "before": 235,
+      "after": 181,
+      "savingPercent": 22.97872340425532
+    },
+    {
+      "sampleId": "code-review",
+      "technique": "concise-tr",
+      "tokenizerId": "r50k_base",
+      "before": 218,
+      "after": 95,
+      "savingPercent": 56.42201834862385
+    },
+    {
+      "sampleId": "code-review",
+      "technique": "en-instructions",
+      "tokenizerId": "r50k_base",
+      "before": 218,
+      "after": 59,
+      "savingPercent": 72.93577981651376
+    },
+    {
+      "sampleId": "code-review",
+      "technique": "auto-filler",
+      "tokenizerId": "r50k_base",
+      "before": 218,
+      "after": 203,
+      "savingPercent": 6.8807339449541285
+    },
+    {
+      "sampleId": "classification",
+      "technique": "concise-tr",
+      "tokenizerId": "r50k_base",
+      "before": 166,
+      "after": 93,
+      "savingPercent": 43.975903614457835
+    },
+    {
+      "sampleId": "classification",
+      "technique": "en-instructions",
+      "tokenizerId": "r50k_base",
+      "before": 166,
+      "after": 79,
+      "savingPercent": 52.40963855421687
+    },
+    {
+      "sampleId": "classification",
+      "technique": "auto-filler",
+      "tokenizerId": "r50k_base",
+      "before": 166,
+      "after": 154,
+      "savingPercent": 7.228915662650603
+    },
+    {
+      "sampleId": "terminology",
+      "technique": "consistent-terms",
+      "tokenizerId": "r50k_base",
+      "before": 133,
+      "after": 124,
+      "savingPercent": 6.7669172932330826
+    },
+    {
+      "sampleId": "terminology",
+      "technique": "concise-tr",
+      "tokenizerId": "r50k_base",
+      "before": 133,
+      "after": 46,
+      "savingPercent": 65.41353383458646
+    },
+    {
+      "sampleId": "terminology",
+      "technique": "auto-filler",
+      "tokenizerId": "r50k_base",
+      "before": 133,
+      "after": 130,
+      "savingPercent": 2.255639097744361
+    },
+    {
+      "sampleId": "json-extract",
+      "technique": "concise-tr",
+      "tokenizerId": "r50k_base",
+      "before": 240,
+      "after": 107,
+      "savingPercent": 55.416666666666664
+    },
+    {
+      "sampleId": "json-extract",
+      "technique": "en-instructions",
+      "tokenizerId": "r50k_base",
+      "before": 240,
+      "after": 87,
+      "savingPercent": 63.75
+    },
+    {
+      "sampleId": "json-extract",
+      "technique": "auto-filler",
+      "tokenizerId": "r50k_base",
+      "before": 240,
+      "after": 236,
+      "savingPercent": 1.6666666666666667
+    },
+    {
+      "sampleId": "system-prompt",
+      "technique": "concise-tr",
+      "tokenizerId": "r50k_base",
+      "before": 231,
+      "after": 84,
+      "savingPercent": 63.63636363636363
+    },
+    {
+      "sampleId": "system-prompt",
+      "technique": "en-instructions",
+      "tokenizerId": "r50k_base",
+      "before": 231,
+      "after": 50,
+      "savingPercent": 78.35497835497836
+    },
+    {
+      "sampleId": "system-prompt",
+      "technique": "auto-filler",
+      "tokenizerId": "r50k_base",
+      "before": 231,
+      "after": 211,
+      "savingPercent": 8.658008658008658
+    },
+    {
+      "sampleId": "summary",
+      "technique": "concise-tr",
+      "tokenizerId": "mistral_tekken_v3",
+      "before": 154,
+      "after": 68,
+      "savingPercent": 55.84415584415584
+    },
+    {
+      "sampleId": "summary",
+      "technique": "en-instructions",
+      "tokenizerId": "mistral_tekken_v3",
+      "before": 154,
+      "after": 61,
+      "savingPercent": 60.38961038961039
+    },
+    {
+      "sampleId": "summary",
+      "technique": "auto-filler",
+      "tokenizerId": "mistral_tekken_v3",
+      "before": 154,
+      "after": 112,
+      "savingPercent": 27.272727272727273
+    },
+    {
+      "sampleId": "code-review",
+      "technique": "concise-tr",
+      "tokenizerId": "mistral_tekken_v3",
+      "before": 130,
+      "after": 64,
+      "savingPercent": 50.76923076923077
+    },
+    {
+      "sampleId": "code-review",
+      "technique": "en-instructions",
+      "tokenizerId": "mistral_tekken_v3",
+      "before": 130,
+      "after": 51,
+      "savingPercent": 60.76923076923077
+    },
+    {
+      "sampleId": "code-review",
+      "technique": "auto-filler",
+      "tokenizerId": "mistral_tekken_v3",
+      "before": 130,
+      "after": 120,
+      "savingPercent": 7.6923076923076925
+    },
+    {
+      "sampleId": "classification",
+      "technique": "concise-tr",
+      "tokenizerId": "mistral_tekken_v3",
+      "before": 105,
+      "after": 58,
+      "savingPercent": 44.76190476190476
+    },
+    {
+      "sampleId": "classification",
+      "technique": "en-instructions",
+      "tokenizerId": "mistral_tekken_v3",
+      "before": 105,
+      "after": 57,
+      "savingPercent": 45.714285714285715
+    },
+    {
+      "sampleId": "classification",
+      "technique": "auto-filler",
+      "tokenizerId": "mistral_tekken_v3",
+      "before": 105,
+      "after": 98,
+      "savingPercent": 6.666666666666667
+    },
+    {
+      "sampleId": "terminology",
+      "technique": "consistent-terms",
+      "tokenizerId": "mistral_tekken_v3",
+      "before": 87,
+      "after": 81,
+      "savingPercent": 6.896551724137931
+    },
+    {
+      "sampleId": "terminology",
+      "technique": "concise-tr",
+      "tokenizerId": "mistral_tekken_v3",
+      "before": 87,
+      "after": 30,
+      "savingPercent": 65.51724137931035
+    },
+    {
+      "sampleId": "terminology",
+      "technique": "auto-filler",
+      "tokenizerId": "mistral_tekken_v3",
+      "before": 87,
+      "after": 85,
+      "savingPercent": 2.2988505747126435
+    },
+    {
+      "sampleId": "json-extract",
+      "technique": "concise-tr",
+      "tokenizerId": "mistral_tekken_v3",
+      "before": 150,
+      "after": 86,
+      "savingPercent": 42.666666666666664
+    },
+    {
+      "sampleId": "json-extract",
+      "technique": "en-instructions",
+      "tokenizerId": "mistral_tekken_v3",
+      "before": 150,
+      "after": 77,
+      "savingPercent": 48.666666666666664
+    },
+    {
+      "sampleId": "json-extract",
+      "technique": "auto-filler",
+      "tokenizerId": "mistral_tekken_v3",
+      "before": 150,
+      "after": 147,
+      "savingPercent": 2
+    },
+    {
+      "sampleId": "system-prompt",
+      "technique": "concise-tr",
+      "tokenizerId": "mistral_tekken_v3",
+      "before": 161,
+      "after": 56,
+      "savingPercent": 65.21739130434783
+    },
+    {
+      "sampleId": "system-prompt",
+      "technique": "en-instructions",
+      "tokenizerId": "mistral_tekken_v3",
+      "before": 161,
+      "after": 49,
+      "savingPercent": 69.56521739130434
+    },
+    {
+      "sampleId": "system-prompt",
+      "technique": "auto-filler",
+      "tokenizerId": "mistral_tekken_v3",
+      "before": 161,
+      "after": 151,
+      "savingPercent": 6.211180124223603
+    },
+    {
+      "sampleId": "summary",
+      "technique": "concise-tr",
+      "tokenizerId": "mistral_sp_v1",
+      "before": 231,
+      "after": 103,
+      "savingPercent": 55.41125541125541
+    },
+    {
+      "sampleId": "summary",
+      "technique": "en-instructions",
+      "tokenizerId": "mistral_sp_v1",
+      "before": 231,
+      "after": 84,
+      "savingPercent": 63.63636363636363
+    },
+    {
+      "sampleId": "summary",
+      "technique": "auto-filler",
+      "tokenizerId": "mistral_sp_v1",
+      "before": 231,
+      "after": 176,
+      "savingPercent": 23.80952380952381
+    },
+    {
+      "sampleId": "code-review",
+      "technique": "concise-tr",
+      "tokenizerId": "mistral_sp_v1",
+      "before": 217,
+      "after": 95,
+      "savingPercent": 56.22119815668203
+    },
+    {
+      "sampleId": "code-review",
+      "technique": "en-instructions",
+      "tokenizerId": "mistral_sp_v1",
+      "before": 217,
+      "after": 59,
+      "savingPercent": 72.8110599078341
+    },
+    {
+      "sampleId": "code-review",
+      "technique": "auto-filler",
+      "tokenizerId": "mistral_sp_v1",
+      "before": 217,
+      "after": 202,
+      "savingPercent": 6.912442396313364
+    },
+    {
+      "sampleId": "classification",
+      "technique": "concise-tr",
+      "tokenizerId": "mistral_sp_v1",
+      "before": 164,
+      "after": 92,
+      "savingPercent": 43.90243902439025
+    },
+    {
+      "sampleId": "classification",
+      "technique": "en-instructions",
+      "tokenizerId": "mistral_sp_v1",
+      "before": 164,
+      "after": 78,
+      "savingPercent": 52.4390243902439
+    },
+    {
+      "sampleId": "classification",
+      "technique": "auto-filler",
+      "tokenizerId": "mistral_sp_v1",
+      "before": 164,
+      "after": 152,
+      "savingPercent": 7.317073170731708
+    },
+    {
+      "sampleId": "terminology",
+      "technique": "consistent-terms",
+      "tokenizerId": "mistral_sp_v1",
+      "before": 130,
+      "after": 123,
+      "savingPercent": 5.384615384615385
+    },
+    {
+      "sampleId": "terminology",
+      "technique": "concise-tr",
+      "tokenizerId": "mistral_sp_v1",
+      "before": 130,
+      "after": 45,
+      "savingPercent": 65.38461538461539
+    },
+    {
+      "sampleId": "terminology",
+      "technique": "auto-filler",
+      "tokenizerId": "mistral_sp_v1",
+      "before": 130,
+      "after": 128,
+      "savingPercent": 1.5384615384615385
+    },
+    {
+      "sampleId": "json-extract",
+      "technique": "concise-tr",
+      "tokenizerId": "mistral_sp_v1",
+      "before": 230,
+      "after": 111,
+      "savingPercent": 51.73913043478261
+    },
+    {
+      "sampleId": "json-extract",
+      "technique": "en-instructions",
+      "tokenizerId": "mistral_sp_v1",
+      "before": 230,
+      "after": 91,
+      "savingPercent": 60.43478260869565
+    },
+    {
+      "sampleId": "json-extract",
+      "technique": "auto-filler",
+      "tokenizerId": "mistral_sp_v1",
+      "before": 230,
+      "after": 226,
+      "savingPercent": 1.7391304347826086
+    },
+    {
+      "sampleId": "system-prompt",
+      "technique": "concise-tr",
+      "tokenizerId": "mistral_sp_v1",
+      "before": 240,
+      "after": 84,
+      "savingPercent": 65
+    },
+    {
+      "sampleId": "system-prompt",
+      "technique": "en-instructions",
+      "tokenizerId": "mistral_sp_v1",
+      "before": 240,
+      "after": 51,
+      "savingPercent": 78.75
+    },
+    {
+      "sampleId": "system-prompt",
+      "technique": "auto-filler",
+      "tokenizerId": "mistral_sp_v1",
+      "before": 240,
+      "after": 220,
+      "savingPercent": 8.333333333333334
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+id	category	tr	en
+sw-001	software	Uygulamayı çalıştırmadan önce bağımlılıkları yüklemeniz gerekiyor.	You need to install the dependencies before running the application.
+sw-002	software	Bu fonksiyon boş bir liste aldığında hata fırlatmamalı.	This function should not throw an error when it receives an empty list.
+sw-003	software	Veritabanı bağlantı dizesini ortam değişkenlerinden okuyoruz.	We read the database connection string from environment variables.
+sw-004	software	Testlerin hepsi yerelde geçiyor ama CI ortamında ikisi başarısız oluyor.	All tests pass locally, but two of them fail in the CI environment.
+sw-005	software	Önbelleği temizledikten sonra derleme süresi iki katına çıktı.	After clearing the cache, the build time doubled.
+sw-006	software	Kullanıcı oturumu kapattığında erişim belirtecini geçersiz kılmalıyız.	We should invalidate the access token when the user logs out.
+sw-007	software	Bu sınıf çok fazla sorumluluk taşıyor, onu daha küçük parçalara bölelim.	This class carries too many responsibilities, so let's split it into smaller parts.
+sw-008	software	Sayfalama parametrelerini doğrulamadan sorguya eklemek güvenlik açığı yaratır.	Adding pagination parameters to the query without validating them creates a security hole.
+sw-009	software	Günlük kayıtlarında kişisel verilerin görünmemesi için maskeleme ekledik.	We added masking so that personal data does not appear in the logs.
+sw-010	software	Yeni sürümü yayınlamadan önce değişiklik günlüğünü güncellemeyi unutmayın.	Do not forget to update the changelog before publishing the new release.
+sw-011	software	Kod incelemesinde değişken isimlerinin daha açıklayıcı olması istendi.	During code review, the reviewers asked for more descriptive variable names.
+sw-012	software	Bellek sızıntısı, olay dinleyicilerinin hiç kaldırılmamasından kaynaklanıyordu.	The memory leak was caused by event listeners that were never removed.
+sw-013	software	API yanıt süresini ölçmek için her isteğe bir zaman damgası ekliyoruz.	We add a timestamp to every request to measure the API response time.
+sw-014	software	Mikroservisler arasındaki iletişimi mesaj kuyruğu üzerinden yürütüyoruz.	We handle communication between microservices through a message queue.
+sw-015	software	Bu sorgu indeks kullanmadığı için tablo büyüdükçe yavaşlıyor.	This query gets slower as the table grows because it does not use an index.
+sw-016	software	Hata ayıklama modunu üretim ortamında asla açık bırakmayın.	Never leave debug mode enabled in the production environment.
+sw-017	software	Depodaki gizli anahtarları taramak için bir ön işleme kancası kurduk.	We set up a pre-commit hook to scan the repository for secret keys.
+sw-018	software	Arayüz bileşenlerini yeniden kullanılabilir hale getirmek bakım maliyetini düşürür.	Making interface components reusable lowers maintenance costs.
+sw-019	software	Zaman aşımı süresini otuz saniyeden on saniyeye indirdik.	We reduced the timeout from thirty seconds to ten seconds.
+sw-020	software	Eşzamanlı isteklerde yarış durumu oluşmaması için kilit kullanıyoruz.	We use a lock to prevent race conditions in concurrent requests.
+sw-021	software	Konteyner imajının boyutunu küçültmek için çok aşamalı derleme kullandık.	We used a multi-stage build to reduce the size of the container image.
+sw-022	software	Bu uç nokta geriye dönük uyumluluk için bir sürüm daha korunacak.	This endpoint will be kept for one more version for backward compatibility.
+sw-023	software	Birim testleri hızlı, entegrasyon testleri ise gerçek veritabanına ihtiyaç duyuyor.	Unit tests are fast, while integration tests need a real database.
+sw-024	software	Yapılandırma dosyasındaki yazım hatası tüm servisin açılmasını engelledi.	A typo in the configuration file prevented the whole service from starting.
+sw-025	software	Kullanıcıdan gelen girdiyi her zaman sunucu tarafında da doğrulayın.	Always validate user input on the server side as well.
+sw-026	software	Dal stratejimiz basit: ana dal her zaman yayınlanabilir durumda kalmalı.	Our branching strategy is simple: the main branch must always stay releasable.
+sw-027	software	Bağımlılık güncellemelerini haftalık olarak otomatik bir iş ile kontrol ediyoruz.	We check dependency updates weekly with an automated job.
+sw-028	software	Yeniden deneme mantığına üstel geri çekilme eklemeden servisi zorluyorduk.	Without exponential backoff in the retry logic, we were overloading the service.
+sw-029	software	Ölçüm panosunda hata oranının son bir saatte arttığını görüyoruz.	On the metrics dashboard we can see that the error rate increased in the last hour.
+sw-030	software	Bu metodun karmaşıklığını azaltmak için erken dönüş kullanabilirsin.	You can use early returns to reduce the complexity of this method.
+sw-031	software	Mobil uygulama çevrimdışıyken değişiklikleri yerel olarak saklıyor.	The mobile app stores changes locally while it is offline.
+sw-032	software	Göç betiği çalıştırılmadan önce veritabanının yedeği alınmalı.	The database must be backed up before the migration script is run.
+sw-033	software	Projeye yeni katılan geliştiriciler için kurulum adımlarını belgeledik.	We documented the setup steps for developers who are new to the project.
+sw-034	software	Önyüzde durum yönetimini sadeleştirince hatalar belirgin şekilde azaldı.	Bugs dropped noticeably once we simplified state management on the frontend.
+sw-035	software	Yük testinde saniyede iki bin isteğe kadar gecikme sabit kaldı.	In the load test, latency stayed flat up to two thousand requests per second.
+sw-036	software	Ortak kütüphaneyi ayrı bir pakete taşıyıp sürümlemeye başladık.	We moved the shared library into a separate package and started versioning it.
+sw-037	software	Hata mesajları kullanıcıya teknik ayrıntı değil, çözüm önerisi sunmalı.	Error messages should offer the user a solution, not technical details.
+sw-038	software	Statik analiz aracı kullanılmayan değişkenleri otomatik olarak işaretliyor.	The static analysis tool automatically flags unused variables.
+sw-039	software	Erişilebilirlik için tüm görsellere alternatif metin eklememiz gerekiyor.	For accessibility, we need to add alternative text to every image.
+sw-040	software	Sürekli teslimat hattımız her birleştirmeden sonra test ortamına dağıtım yapıyor.	Our continuous delivery pipeline deploys to the test environment after every merge.
+ai-001	ai	Büyük dil modelleri metni doğrudan kelimeler yerine belirteçler halinde işler.	Large language models process text as tokens rather than directly as words.
+ai-002	ai	Bağlam penceresi dolduğunda modelin eski mesajları unutması kaçınılmazdır.	When the context window fills up, it is inevitable that the model forgets older messages.
+ai-003	ai	İstem mühendisliği, modelden istediğimiz çıktıyı almak için talimatları düzenlemektir.	Prompt engineering is the practice of shaping instructions to get the output we want from a model.
+ai-004	ai	Modelden yanıtı her zaman geçerli bir JSON nesnesi olarak döndürmesini istedik.	We asked the model to always return its answer as a valid JSON object.
+ai-005	ai	Erişimle güçlendirilmiş üretim, modelin bilmediği belgeleri bağlama eklemeyi sağlar.	Retrieval-augmented generation lets us add documents the model does not know to the context.
+ai-006	ai	Gömme vektörleri benzer anlamdaki cümleleri birbirine yakın konumlandırır.	Embedding vectors place sentences with similar meanings close to each other.
+ai-007	ai	Modelin uydurduğu kaynakları yakalamak için yanıtları otomatik olarak kontrol ediyoruz.	We automatically check the answers to catch sources that the model made up.
+ai-008	ai	Sıcaklık değerini düşürmek çıktıların daha tutarlı olmasını sağlar.	Lowering the temperature makes the outputs more consistent.
+ai-009	ai	Araç çağırma özelliği sayesinde model hava durumu servisini kendisi sorgulayabiliyor.	Thanks to tool calling, the model can query the weather service by itself.
+ai-010	ai	Değerlendirme kümemizde yüz örnek var ve her biri elle etiketlendi.	Our evaluation set has one hundred examples, and each one was labeled by hand.
+ai-011	ai	Kod asistanı testleri yazdı ama kenar durumlarını gözden kaçırdı.	The coding assistant wrote the tests but missed the edge cases.
+ai-012	ai	Uzun belgeleri parçalara bölüp her parçayı ayrı ayrı özetliyoruz.	We split long documents into chunks and summarize each chunk separately.
+ai-013	ai	Türkçe metinlerde belirteç sayısı İngilizceye göre belirgin şekilde daha yüksek çıkıyor.	The token count for Turkish text comes out noticeably higher than for English.
+ai-014	ai	Önbelleğe alınmış istem kullanınca tekrarlanan sistem talimatlarının maliyeti düştü.	Using a cached prompt lowered the cost of repeated system instructions.
+ai-015	ai	Model sınıflandırma görevinde yüzde doksan iki doğruluğa ulaştı.	The model reached ninety-two percent accuracy on the classification task.
+ai-016	ai	Ajanın her adımda hangi aracı seçtiğini günlüğe yazmak hata ayıklamayı kolaylaştırıyor.	Logging which tool the agent chooses at each step makes debugging easier.
+ai-017	ai	İnce ayar yapmadan önce birkaç örnekli istemlerle sonuçları denemek daha ucuz.	Trying a few-shot prompt before fine-tuning is cheaper.
+ai-018	ai	Modelin yanıt üretme hızı çıktı belirteci sayısıyla doğrudan ilişkili.	The speed at which the model produces an answer is directly related to the number of output tokens.
+ai-019	ai	Müşteri destek botu cevap veremediğinde konuşmayı bir insana aktarıyor.	When the customer support bot cannot answer, it hands the conversation over to a human.
+ai-020	ai	Görsel tanıma modeli düşük ışıkta çekilmiş fotoğraflarda zorlanıyor.	The image recognition model struggles with photos taken in low light.
+ai-021	ai	Yapay zekâ ile üretilen kodun da insan yazımı kod kadar incelenmesi gerekir.	Code generated with AI needs to be reviewed as carefully as code written by people.
+ai-022	ai	Bu istem çok uzun olduğu için önemli talimatlar ortada kayboluyordu.	Because this prompt was too long, important instructions were getting lost in the middle.
+ai-023	ai	Fatura tutarını azaltmak için kısa görevlerde daha küçük bir model kullanıyoruz.	To lower the bill, we use a smaller model for short tasks.
+ai-024	ai	Modelin Türkçe yazım kurallarına uyup uymadığını ayrıca kontrol ediyoruz.	We separately check whether the model follows Turkish spelling rules.
+ai-025	ai	Vektör veritabanında arama yapmadan önce sorguyu yeniden yazdırmak isabeti artırdı.	Having the query rewritten before searching the vector database improved precision.
+ai-026	ai	Yapılandırılmış çıktı şeması tanımlayınca ayrıştırma hataları neredeyse sıfırlandı.	Once we defined a structured output schema, parsing errors almost disappeared.
+ai-027	ai	Toplu işleme arayüzü gece çalışan işler için daha ekonomik.	The batch processing interface is more economical for jobs that run at night.
+ai-028	ai	Konuşma geçmişini özetleyerek bağlamda daha fazla yer açıyoruz.	We free up more room in the context by summarizing the conversation history.
+ai-029	ai	Model belirsiz bir soruyla karşılaşınca tahmin yürütmek yerine açıklama istemeli.	When the model faces an ambiguous question, it should ask for clarification instead of guessing.
+ai-030	ai	Yerel olarak çalışan küçük modeller gizlilik açısından bazı ekipler için cazip.	Small models that run locally are attractive to some teams for privacy reasons.
+ev-001	everyday	Yarın sabah erken kalkıp yürüyüşe çıkmayı planlıyorum.	I am planning to get up early tomorrow morning and go for a walk.
+ev-002	everyday	Markete giderken ekmek ve süt almayı unutma.	Do not forget to buy bread and milk on your way to the market.
+ev-003	everyday	Hafta sonu hava güzel olursa sahilde piknik yapabiliriz.	If the weather is nice at the weekend, we can have a picnic on the beach.
+ev-004	everyday	Toplantı öğleden sonra üçe ertelendi, takvimini güncelleyebilir misin?	The meeting was moved to three in the afternoon; can you update your calendar?
+ev-005	everyday	Kahvemi şekersiz ve biraz sütlü içmeyi seviyorum.	I like to drink my coffee without sugar and with a little milk.
+ev-006	everyday	Otobüs trafikte sıkıştığı için işe yarım saat geç kaldım.	I was half an hour late for work because the bus got stuck in traffic.
+ev-007	everyday	Bu kitabı bitirdiğimde sana ödünç verebilirim.	I can lend you this book when I finish it.
+ev-008	everyday	Kışın evin ısınması için pencerelerin yalıtımını yeniledik.	We renewed the window insulation so that the house stays warm in winter.
+ev-009	everyday	Çocuklar parkta oynarken biz bankta oturup sohbet ettik.	While the children played in the park, we sat on a bench and chatted.
+ev-010	everyday	Akşam yemeğinde mercimek çorbası ve pilav var.	There is lentil soup and rice for dinner.
+ev-011	everyday	Telefonumun şarjı bitmek üzere, yakınlarda priz var mı?	My phone is about to run out of battery; is there a socket nearby?
+ev-012	everyday	Bisikletimin lastiği patladı, tamirciye götürmem gerekiyor.	My bike has a flat tire, so I need to take it to the repair shop.
+ev-013	everyday	Geçen yaz ailemle birlikte küçük bir sahil kasabasında tatil yaptık.	Last summer I went on holiday with my family in a small seaside town.
+ev-014	everyday	Komşumuz bahçesinde domates ve biber yetiştiriyor.	Our neighbor grows tomatoes and peppers in the garden.
+ev-015	everyday	Sınavdan önce düzenli uyumak, gece boyu çalışmaktan daha faydalı.	Sleeping regularly before an exam is more useful than studying all night.
+ev-016	everyday	Yağmur başlayınca şemsiyemi evde unuttuğumu fark ettim.	When the rain started, I realized I had left my umbrella at home.
+ev-017	everyday	Doğum günü için küçük bir sürpriz parti hazırlıyoruz.	We are preparing a small surprise party for the birthday.
+ev-018	everyday	Kütüphanede sessiz bir köşe bulup iki saat ders çalıştım.	I found a quiet corner in the library and studied for two hours.
+ev-019	everyday	Bu tarifte un yerine öğütülmüş yulaf kullanabilirsin.	You can use ground oats instead of flour in this recipe.
+ev-020	everyday	Trenin kalkmasına on dakika var, biraz acele etmeliyiz.	The train leaves in ten minutes, so we should hurry a little.
+ev-021	everyday	Kedimiz her sabah tam altıda mama istemek için bizi uyandırıyor.	Our cat wakes us up at exactly six every morning to ask for food.
+ev-022	everyday	Elektrik faturası geçen aya göre biraz daha yüksek geldi.	The electricity bill came in a bit higher than last month.
+ev-023	everyday	Yeni taşındığımız mahallede güzel bir fırın keşfettik.	We discovered a nice bakery in the neighborhood we just moved into.
+ev-024	everyday	Spor salonuna haftada üç gün gitmeye karar verdim.	I decided to go to the gym three days a week.
+ev-025	everyday	Arkadaşım yurt dışından dönünce hep birlikte yemeğe çıkacağız.	When my friend comes back from abroad, we will all go out for dinner together.
+ev-026	everyday	Balkondaki çiçekleri sulamayı iki gündür unutuyorum.	I have been forgetting to water the flowers on the balcony for two days.
+ev-027	everyday	Bayramda büyüklerimizi ziyaret edip el öpmeye gideceğiz.	During the holiday we will visit our elders and kiss their hands.
+ev-028	everyday	Kargo bugün gelmezse müşteri hizmetlerini arayacağım.	If the package does not arrive today, I will call customer service.
+ev-029	everyday	Çay demlenirken masayı hazırlayabilir misin?	Can you set the table while the tea is brewing?
+ev-030	everyday	Şehir merkezinde park yeri bulmak giderek zorlaşıyor.	Finding a parking spot in the city center is getting harder and harder.
